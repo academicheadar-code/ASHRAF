@@ -1,0 +1,2391 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="terracotta">
+  <title>دليل أحكام المدود واختبارات التلاوة للصف الثاني عشر — الأستاذ أشرف الحوراني</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces (Terracotta) */
+      --background: #f9f3eb;
+      --surface-container-low: #f3e9dc;
+      --surface-container: #ede0d0;
+      --surface-container-high: #e4d4c0;
+      --surface-paper: #fdfaf5;
+
+      /* Ink */
+      --on-surface: #261b15;
+      --on-surface-variant: #57483f;
+
+      /* Borders */
+      --outline: #9e8a78;
+      --outline-variant: #dfd0be;
+      --primary-border: #c98a6b;
+      --secondary-border: #c4b29e;
+      --tertiary-border: #b5d6c9;
+
+      /* Accents */
+      --primary: #b84a24;
+      --primary-hover: #9e3d1b;
+      --on-primary: #ffffff;
+      --primary-container: #f7ebe0;
+      --on-primary-container: #7d2e12;
+      --secondary: #8f6524;
+      --secondary-container: #f6ebd7;
+      --on-secondary-container: #6b4914;
+      --tertiary: #1d6356;
+      --tertiary-container: #e1efe9;
+      --on-tertiary-container: #13473d;
+      --error: #b82929;
+      --on-error: #ffffff;
+      --error-container: #fbe8e8;
+      --on-error-container: #8a1f1f;
+
+      /* Data series */
+      --data-1: #b84a24;
+      --data-2: #1d6356;
+      --data-3: #b5893e;
+      --data-4: #8c3838;
+      --data-context: #a39384;
+
+      /* Semantic tokens */
+      --positive: #1d6356;
+      --positive-container: #e1efe9;
+      --warning: #9c6216;
+      --warning-container: #f8ecd9;
+      --focus: #b84a24;
+
+      /* Fonts (Arabic-first stacks + Terracotta pairings) */
+      --font-headline: 'Amiri', 'Cormorant Garamond', serif;
+      --font-quran: 'Amiri', serif;
+      --font-body: 'Noto Sans Arabic', 'Plus Jakarta Sans', sans-serif;
+      --font-label: 'Noto Sans Arabic', 'IBM Plex Mono', monospace;
+      --font-mono: 'IBM Plex Mono', 'Noto Sans Arabic', monospace;
+
+      /* Type scale (Narrative) */
+      --display-size: clamp(2.25rem, 1.5rem + 3vw, 3.6rem);
+      --headline-size: clamp(1.625rem, 1.25rem + 1.5vw, 2.35rem);
+      --subhead-size: clamp(1.2rem, 1.05rem + 0.5vw, 1.45rem);
+      --body-size: clamp(1.03rem, 0.98rem + 0.2vw, 1.125rem);
+      --label-size: clamp(0.75rem, 0.72rem + 0.12vw, 0.85rem);
+
+      /* Shape */
+      --rounded-sm: 0.25rem;
+      --rounded: 0.375rem;
+      --rounded-lg: 0.75rem;
+      --rounded-xl: 1rem;
+      --rounded-arch: 28px 28px 6px 6px;
+      --rounded-full: 9999px;
+
+      /* Style effects */
+      --soft-shadow: 0 4px 18px rgb(38 27 21 / 0.04);
+      --soft-shadow-raised: 0 8px 28px rgb(38 27 21 / 0.08);
+      --warm-hairline: 1px solid var(--outline-variant);
+      --brass-gradient: linear-gradient(90deg, #d8c3b0, #b5893e, #d8c3b0);
+      --focus-ring: 0 0 0 3px rgb(184 74 36 / 0.28);
+
+      /* Spacing scale */
+      --space-2xs: 0.125rem;
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.75;
+      scroll-behavior: smooth;
+    }
+    header { position: static !important; }
+    button, input, select, textarea { font-family: inherit; }
+
+    /* Accessibility focus */
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Layout container */
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-xl);
+      padding: var(--space-lg);
+      max-width: 1140px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Typography */
+    h1, h2, h3, h4 {
+      font-family: var(--font-headline);
+      color: var(--on-surface);
+      margin-top: 0;
+      letter-spacing: 0;
+    }
+    p {
+      margin-top: 0;
+      margin-bottom: var(--space-md);
+      max-width: 72ch;
+    }
+    .title {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: var(--display-size);
+      line-height: 1.2;
+      margin-bottom: var(--space-md);
+    }
+    .title em {
+      font-style: normal;
+      color: var(--primary);
+      text-decoration: underline;
+      text-decoration-color: var(--primary-border);
+      text-decoration-thickness: 3px;
+      text-underline-offset: 8px;
+    }
+    .section-title {
+      font-size: var(--headline-size);
+      font-weight: 700;
+      line-height: 1.25;
+      margin-bottom: var(--space-sm);
+    }
+    .section-title em {
+      font-style: normal;
+      color: var(--primary);
+    }
+    .subhead {
+      font-size: var(--subhead-size);
+      font-weight: 700;
+      line-height: 1.35;
+      margin-bottom: var(--space-sm);
+    }
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      color: var(--primary);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      letter-spacing: 0;
+      margin-bottom: var(--space-sm);
+    }
+    .muted { color: var(--on-surface-variant); }
+    .quran {
+      font-family: var(--font-quran);
+      font-size: 1.45em;
+      line-height: 1.9;
+      color: var(--on-surface);
+      font-weight: 400;
+    }
+    .quran-focus {
+      color: var(--primary);
+      font-weight: 700;
+      background: var(--primary-container);
+      padding: 0 var(--space-xs);
+      border-radius: var(--rounded-sm);
+    }
+    .quran-emerald {
+      color: var(--on-tertiary-container);
+      font-weight: 700;
+      background: var(--tertiary-container);
+      padding: 0 var(--space-xs);
+      border-radius: var(--rounded-sm);
+    }
+    .mono-num {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      direction: ltr;
+      display: inline-block;
+    }
+
+    /* Defining Treatments: Brass diamond rule, Arch cards, Emerald badges */
+    .ornament-rule {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      margin-block: var(--space-md);
+      color: var(--secondary);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+    .ornament-rule::before,
+    .ornament-rule::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--brass-gradient);
+    }
+
+    .badge-emerald {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      background: var(--tertiary-container);
+      color: var(--on-tertiary-container);
+      border: 1px solid var(--tertiary-border);
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+    .badge-terracotta {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border: 1px solid var(--primary-border);
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+    }
+    .badge-brass {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      background: var(--secondary-container);
+      color: var(--on-secondary-container);
+      border: 1px solid var(--secondary-border);
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+    }
+
+    /* Hero & Teacher Spotlight */
+    .hero-band {
+      padding-top: var(--space-lg);
+      padding-bottom: var(--space-md);
+      border-bottom: var(--warm-hairline);
+    }
+    .hero-top-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+    .teacher-spotlight {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      align-items: center;
+      gap: var(--space-lg);
+      background: var(--surface-container-low);
+      border: 1px solid var(--primary-border);
+      border-right: 5px solid var(--primary);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      box-shadow: var(--soft-shadow);
+      margin-bottom: var(--space-lg);
+    }
+    .teacher-seal {
+      width: 68px;
+      height: 68px;
+      border-radius: var(--rounded-arch);
+      background: var(--primary);
+      color: var(--on-primary);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-headline);
+      font-size: 1.8rem;
+      font-weight: 700;
+      box-shadow: var(--soft-shadow);
+      flex-shrink: 0;
+    }
+    .teacher-name {
+      font-family: var(--font-headline);
+      font-size: clamp(1.4rem, 1.1rem + 0.9vw, 1.85rem);
+      font-weight: 700;
+      color: var(--primary);
+      margin: 0 0 var(--space-2xs) 0;
+      line-height: 1.25;
+    }
+    .teacher-role {
+      font-size: 0.95rem;
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+
+    /* Riad Arch Metric Row */
+    .arch-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+      gap: var(--space-md);
+      margin-top: var(--space-lg);
+    }
+    .arch-card {
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded-arch);
+      padding: var(--space-lg) var(--space-md) var(--space-md);
+      text-align: center;
+      box-shadow: var(--soft-shadow);
+      transition: transform var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out);
+    }
+    .arch-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--soft-shadow-raised);
+    }
+    .arch-card.is-featured {
+      background: var(--primary-container);
+      border-color: var(--primary-border);
+    }
+    .arch-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+      margin-bottom: var(--space-xs);
+    }
+    .arch-figure {
+      font-family: var(--font-headline);
+      font-size: 2.25rem;
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--on-surface);
+      margin-bottom: var(--space-xs);
+    }
+    .arch-card.is-featured .arch-figure {
+      color: var(--primary);
+    }
+    .arch-caption {
+      font-size: 0.875rem;
+      color: var(--tertiary);
+      font-weight: 600;
+    }
+
+    /* Navigation Pills */
+    .section-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      margin-top: var(--space-lg);
+      padding-top: var(--space-md);
+      border-top: var(--warm-hairline);
+    }
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded-full);
+      color: var(--on-surface);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+    .nav-pill:hover {
+      background: var(--primary-container);
+      border-color: var(--primary-border);
+      color: var(--on-primary-container);
+    }
+
+    /* Sections & Tonal Plaster Bands */
+    .narrative-section {
+      padding: var(--space-xl);
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--soft-shadow);
+    }
+    .narrative-section.is-band {
+      background: var(--surface-container);
+    }
+    .narrative-section.is-paper {
+      background: var(--surface-paper);
+    }
+    .section-header {
+      margin-bottom: var(--space-lg);
+      padding-bottom: var(--space-md);
+      border-bottom: var(--warm-hairline);
+    }
+
+    /* Cards & Grids */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+    .card-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+    .rule-card {
+      background: var(--surface-paper);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      box-shadow: var(--soft-shadow);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .rule-card.is-highlighted {
+      border-top: 4px solid var(--primary);
+    }
+    .rule-card.is-emerald {
+      border-top: 4px solid var(--tertiary);
+    }
+    .rule-card.is-brass {
+      border-top: 4px solid var(--secondary);
+    }
+    .rule-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+      margin-bottom: var(--space-xs);
+    }
+    .example-box {
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      margin-top: var(--space-xs);
+    }
+    .callout-note {
+      background: var(--tertiary-container);
+      color: var(--on-tertiary-container);
+      border-right: 4px solid var(--tertiary);
+      border-radius: var(--rounded);
+      padding: var(--space-md) var(--space-lg);
+      margin-block: var(--space-md);
+    }
+    .callout-warn {
+      background: var(--warning-container);
+      color: var(--on-surface);
+      border-right: 4px solid var(--warning);
+      border-radius: var(--rounded);
+      padding: var(--space-md) var(--space-lg);
+      margin-block: var(--space-md);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-lg);
+      border-radius: var(--rounded-full);
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .btn:active:not(:disabled) { transform: translateY(1px); }
+    .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+    .btn-primary:hover:not(:disabled) {
+      background: var(--primary-hover);
+      box-shadow: var(--soft-shadow);
+    }
+    .btn-secondary {
+      background: var(--surface-paper);
+      color: var(--on-surface);
+      border-color: var(--secondary-border);
+    }
+    .btn-secondary:hover:not(:disabled) {
+      background: var(--surface-container-high);
+    }
+    .btn-emerald {
+      background: var(--tertiary);
+      color: var(--on-primary);
+    }
+    .btn-emerald:hover:not(:disabled) {
+      background: var(--on-tertiary-container);
+    }
+    .btn-danger-outline {
+      background: transparent;
+      color: var(--error);
+      border-color: var(--error);
+    }
+    .btn-danger-outline:hover:not(:disabled) {
+      background: var(--error-container);
+    }
+    .btn-chip {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      background: var(--surface-paper);
+      border: 1px solid var(--secondary-border);
+      color: var(--on-surface);
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .btn-chip:hover {
+      background: var(--primary-container);
+      border-color: var(--primary-border);
+    }
+    .btn-chip.is-active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded-lg);
+      background: var(--surface-paper);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: right;
+    }
+    th {
+      background: var(--surface-container-high);
+      color: var(--on-surface);
+      font-family: var(--font-label);
+      font-size: 0.88rem;
+      font-weight: 700;
+      padding: var(--space-md);
+      border-bottom: 1px solid var(--outline-variant);
+    }
+    td {
+      padding: var(--space-md);
+      border-bottom: 1px solid var(--outline-variant);
+      vertical-align: top;
+    }
+    tr:last-child td { border-bottom: none; }
+
+    /* Interactive Beat Simulator */
+    .beat-studio {
+      background: var(--surface-paper);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      margin-top: var(--space-lg);
+    }
+    .beat-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+    .beat-track {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: var(--space-sm);
+      margin-block: var(--space-md);
+    }
+    .beat-cell {
+      height: 52px;
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: var(--on-surface-variant);
+      transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+    .beat-cell.is-target {
+      border-color: var(--primary-border);
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+    .beat-cell.is-lit {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+      transform: scale(1.04);
+    }
+    .beat-cell.is-inactive {
+      opacity: 0.38;
+    }
+
+    /* Interactive Duration Chart */
+    .chart-shell {
+      background: var(--surface-paper);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      margin-top: var(--space-lg);
+    }
+    .duration-bars {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+      margin-top: var(--space-md);
+    }
+    .duration-row {
+      display: grid;
+      grid-template-columns: minmax(150px, 210px) minmax(0, 1fr) 90px;
+      align-items: center;
+      gap: var(--space-md);
+      padding: var(--space-xs) 0;
+    }
+    .bar-track {
+      position: relative;
+      height: 28px;
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      overflow: hidden;
+    }
+    .bar-fill {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      right: 0;
+      border-radius: var(--rounded-sm);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+    .bar-range-extra {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      right: 0;
+      opacity: 0.35;
+      border-radius: var(--rounded-sm);
+    }
+    .bar-fill.c-terracotta, .bar-range-extra.c-terracotta { background: var(--data-1); }
+    .bar-fill.c-emerald, .bar-range-extra.c-emerald { background: var(--data-2); }
+    .bar-fill.c-brass, .bar-range-extra.c-brass { background: var(--data-3); }
+    .bar-fill.c-rose, .bar-range-extra.c-rose { background: var(--data-4); }
+
+    /* Huruf Muqatta'ah Matrix */
+    .muqattaah-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-md);
+      margin-top: var(--space-md);
+    }
+    .letter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+      margin-top: var(--space-sm);
+    }
+    .letter-tile {
+      min-width: 40px;
+      height: 40px;
+      padding: 0 var(--space-sm);
+      border-radius: var(--rounded);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-quran);
+      font-size: 1.25rem;
+      font-weight: 700;
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+    }
+
+    /* Rank Ladder (Aqwa Al-Sababayn) */
+    .ladder-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .rank-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      padding: var(--space-sm) var(--space-md);
+      background: var(--surface-paper);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      margin-bottom: var(--space-sm);
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .rank-item.is-winner {
+      background: var(--primary-container);
+      border-color: var(--primary);
+      box-shadow: var(--soft-shadow);
+    }
+    .rank-item.is-runner {
+      background: var(--tertiary-container);
+      border-color: var(--tertiary);
+    }
+
+    /* Interactive Activities & Quiz */
+    .activity-panel {
+      background: var(--surface-paper);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      margin-top: var(--space-lg);
+    }
+    .word-bank {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+    .word-pill {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      font-family: var(--font-quran);
+      font-size: 1.3rem;
+      color: var(--on-surface);
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .word-pill:hover {
+      background: var(--primary-container);
+      border-color: var(--primary-border);
+    }
+    .word-pill.is-active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+
+    .verse-interactive {
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      font-family: var(--font-quran);
+      font-size: clamp(1.35rem, 1.15rem + 0.8vw, 1.85rem);
+      line-height: 2.2;
+      text-align: center;
+      margin-bottom: var(--space-md);
+    }
+    .verse-hotspot {
+      display: inline-block;
+      padding: 0 var(--space-sm);
+      margin: 0 var(--space-2xs);
+      border-radius: var(--rounded);
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border: 1px solid var(--primary-border);
+      cursor: pointer;
+      font-family: inherit;
+      font-size: inherit;
+      line-height: 1.6;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+    .verse-hotspot:hover {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+    .verse-hotspot.is-solved {
+      background: var(--tertiary-container);
+      color: var(--on-tertiary-container);
+      border-color: var(--tertiary);
+    }
+    .verse-hotspot.is-current {
+      box-shadow: var(--focus-ring);
+    }
+
+    /* Exam Options */
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+      gap: var(--space-sm);
+      margin-top: var(--space-md);
+    }
+    .option-btn {
+      min-height: 48px;
+      padding: var(--space-sm) var(--space-md);
+      text-align: right;
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      color: var(--on-surface);
+      font-size: 0.98rem;
+      font-weight: 500;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .option-btn:hover:not(:disabled) {
+      background: var(--primary-container);
+      border-color: var(--primary-border);
+    }
+    .option-btn.is-correct {
+      background: var(--positive-container);
+      border-color: var(--positive);
+      color: var(--on-tertiary-container);
+      font-weight: 700;
+    }
+    .option-btn.is-wrong {
+      background: var(--error-container);
+      border-color: var(--error);
+      color: var(--on-error-container);
+      font-weight: 700;
+    }
+    .feedback-box {
+      margin-top: var(--space-md);
+      padding: var(--space-md);
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline-variant);
+      background: var(--surface-container-low);
+    }
+    .feedback-box.is-correct {
+      background: var(--positive-container);
+      border-color: var(--positive);
+      color: var(--on-tertiary-container);
+    }
+    .feedback-box.is-wrong {
+      background: var(--error-container);
+      border-color: var(--error);
+      color: var(--on-error-container);
+    }
+
+    /* Form Controls */
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .field-label {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--on-surface);
+    }
+    .text-input, .select-input {
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline);
+      border-radius: var(--rounded);
+      color: var(--on-surface);
+      font-size: 1rem;
+    }
+    .text-input:focus, .select-input:focus {
+      border-color: var(--primary);
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+    .export-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: end;
+      gap: var(--space-md);
+      margin-top: var(--space-md);
+    }
+
+    /* Progress Bar */
+    .progress-rail {
+      width: 100%;
+      height: 10px;
+      background: var(--surface-container-high);
+      border-radius: var(--rounded-full);
+      overflow: hidden;
+      margin-block: var(--space-sm);
+    }
+    .progress-fill {
+      height: 100%;
+      background: var(--primary);
+      width: 0%;
+      transition: width var(--dur-short) var(--ease-out);
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: var(--warm-hairline);
+      padding-block: var(--space-xl);
+      text-align: center;
+      color: var(--on-surface-variant);
+      font-size: 0.95rem;
+    }
+
+    /* Scroll reveal */
+    .reveal-item {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity var(--dur-long) var(--ease-out), transform var(--dur-long) var(--ease-out);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 780px) {
+      .teacher-spotlight {
+        grid-template-columns: minmax(0, 1fr);
+        text-align: right;
+      }
+      .ladder-layout {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .duration-row {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-xs);
+      }
+    }
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-md);
+        gap: var(--space-lg);
+      }
+      .narrative-section {
+        padding: var(--space-lg) var(--space-md);
+      }
+      .beat-track {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-grid">
+
+    <!-- HERO & EDUCATOR SPOTLIGHT -->
+    <header class="hero-band">
+      <div class="hero-top-row">
+        <span class="badge-terracotta">منهاج التلاوة والتجويد • الصف الثاني عشر</span>
+        <span class="badge-emerald">رواية حفص عن عاصم</span>
+      </div>
+
+      <h1 class="title">دليل أحكام <em>المدود</em> واختبارات التلاوة</h1>
+      <p class="muted">مرجع تعليمي تفاعلي يجمع الشرح المنهجي لأحكام المد الأصلي والفرعي وملحقاتها، مع مختبرٍ صوتيٍّ وبصريٍّ لمقادير الحركات، وأنشطةٍ تطبيقية، ونماذج اختباراتٍ شاملة تحاكي اختبارات التلاوة للصف الثاني عشر.</p>
+
+      <div class="ornament-rule">◆ إعداد وتقديم الأستاذ أشرف الحوراني ◆</div>
+
+      <div class="teacher-spotlight" aria-label="بطاقة المعلم">
+        <div class="teacher-seal" aria-hidden="true">أ</div>
+        <div>
+          <span class="kicker">مُعدّ الدليل والمشرف العلمي</span>
+          <h2 class="teacher-name">الأستاذ أشرف الحوراني</h2>
+          <p class="teacher-role">دليل الشرح الميسّر لأحكام المدود، ومهارات استخراجها من الآيات الكريمة، وبنك تدريبات واختبارات التلاوة للصف الثاني عشر.</p>
+        </div>
+        <div>
+          <a href="#sec-exams" class="btn btn-primary">ابدأ اختبارات التلاوة</a>
+        </div>
+      </div>
+
+      <!-- 4-Column Riad Arch Summary -->
+      <div class="arch-grid">
+        <div class="arch-card">
+          <div class="arch-label">الأقسام الكبرى للمد</div>
+          <div class="arch-figure">٢</div>
+          <div class="arch-caption">مد أصلي • مد فرعي</div>
+        </div>
+        <div class="arch-card">
+          <div class="arch-label">الأنواع التفصيلية</div>
+          <div class="arch-figure">١٠</div>
+          <div class="arch-caption">بين الهمز والسكون والملحقات</div>
+        </div>
+        <div class="arch-card">
+          <div class="arch-label">مقياس الزمن الصوتي</div>
+          <div class="arch-figure">٢–٦</div>
+          <div class="arch-caption">حركات مضبوطة الأداء</div>
+        </div>
+        <div class="arch-card is-featured">
+          <div class="arch-label">تقدّمك في الدليل</div>
+          <div class="arch-figure" id="hero-progress-pct">٠٪</div>
+          <div class="arch-caption" id="hero-progress-detail">ابدأ الأنشطة أو الاختبارات</div>
+        </div>
+      </div>
+
+      <nav class="section-nav" aria-label="فهرس الأقسام">
+        <a class="nav-pill" href="#sec-intro">١. الأساسيات ومحاكي الحركات</a>
+        <a class="nav-pill" href="#sec-asli">٢. المد الطبيعي وملحقاته</a>
+        <a class="nav-pill" href="#sec-hamz">٣. المد بسبب الهمز</a>
+        <a class="nav-pill" href="#sec-sukoon">٤. المد بسبب السكون</a>
+        <a class="nav-pill" href="#sec-ranks">٥. قاعدة أقوى السببين</a>
+        <a class="nav-pill" href="#sec-activities">٦. الأنشطة التفاعلية</a>
+        <a class="nav-pill" href="#sec-exams">٧. اختبارات التلاوة</a>
+      </nav>
+    </header>
+
+    <!-- SECTION 1: BASICS & BEAT SIMULATOR -->
+    <section id="sec-intro" class="narrative-section is-paper reveal-item">
+      <div class="section-header">
+        <span class="kicker">المحور الأول • التأسيس الصوتي</span>
+        <h2 class="section-title">حرف المدّ لا يتمدّد من فراغ: <em>ثلاثة حروف</em> ومقياس زمني واحد</h2>
+        <p class="muted"><strong>المدّ لغةً:</strong> الزيادة والمطّ. <strong>واصطلاحاً:</strong> إطالة الصوت بحرف من حروف المدّ الثلاثة عند وجود سبب، أو إثباته في ذاته بمقدار حركتين.</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="rule-card is-highlighted">
+          <div class="rule-meta-row">
+            <span class="badge-terracotta">حرف المد ١</span>
+            <span class="badge-emerald">شرطه: فتح ما قبله</span>
+          </div>
+          <h3 class="subhead">الألف الساكنة</h3>
+          <p>لا تكون الألف في العربية إلا ساكنة، ولا يكون ما قبلها إلا مفتوحاً في كل أحوالها.</p>
+          <div class="example-box">
+            <span class="quran">قَ<span class="quran-focus">ا</span>لَ • الصَّ<span class="quran-focus">ا</span>لِحَاتِ</span>
+          </div>
+        </article>
+
+        <article class="rule-card is-highlighted">
+          <div class="rule-meta-row">
+            <span class="badge-terracotta">حرف المد ٢</span>
+            <span class="badge-emerald">شرطه: ضمّ ما قبله</span>
+          </div>
+          <h3 class="subhead">الواو الساكنة المضموم ما قبلها</h3>
+          <p>تُعدّ الواو حرف مدّ إذا كانت ساكنة وجاء قبلها حرف مضموم، فإن فُتح ما قبلها تحوّلت إلى حرف لين.</p>
+          <div class="example-box">
+            <span class="quran">يَقُ<span class="quran-focus">و</span>لُ • الْمُفْلِحُ<span class="quran-focus">و</span>نَ</span>
+          </div>
+        </article>
+
+        <article class="rule-card is-highlighted">
+          <div class="rule-meta-row">
+            <span class="badge-terracotta">حرف المد ٣</span>
+            <span class="badge-emerald">شرطه: كسر ما قبله</span>
+          </div>
+          <h3 class="subhead">الياء الساكنة المكسور ما قبلها</h3>
+          <p>تُعدّ الياء حرف مدّ إذا سكنت وانكسر ما قبلها، وقد اجتمعت الحروف الثلاثة بشروطها في كلمة واحدة.</p>
+          <div class="example-box">
+            <span class="quran">نُ<span class="quran-focus">و</span>حِ<span class="quran-focus">ي</span>هَ<span class="quran-focus">ا</span></span>
+            <div class="muted">آية واحدة جمعت الحروف الثلاثة بشروطها (هود: ٤٩).</div>
+          </div>
+        </article>
+      </div>
+
+      <div class="callout-warn">
+        <strong>تنبيه امتحاني متكرر:</strong> الواو والياء الساكنتان إذا <strong>فُتح ما قبلهما</strong> (مثل: <span class="quran">خَوْفٍ</span>، <span class="quran">الْبَيْتِ</span>) تُسمّيان <strong>حرفَي لين</strong> لا حرفَي مدّ؛ لذلك لا يُمدّان وصلاً أصلاً، وإنما يُمدّان عند الوقف فقط (مد اللين).
+      </div>
+
+      <!-- Interactive Beat Simulator -->
+      <div class="beat-studio">
+        <div class="rule-meta-row">
+          <span class="badge-emerald">مختبر الإيقاع الصوتي للحركات</span>
+        </div>
+        <h3 class="subhead">جرّب قياس زمن المد عملياً (الحركة = قبض الإصبع أو بسطه باعتدال)</h3>
+        <p class="muted">اختر مقدار المد المطلوب ثم شغّل المؤقّت الصوتي والبصري لضبط الفارق الدقيق بين القصر (حركتان)، والتوسط (٤ حركات)، وفويق التوسط (٥)، والإشباع (٦ حركات).</p>
+
+        <div class="beat-controls" role="group" aria-label="اختيار عدد الحركات">
+          <button type="button" class="btn-chip is-active" id="beat-opt-2" onclick="selectBeatCount(2)">حركتان (القصر)</button>
+          <button type="button" class="btn-chip" id="beat-opt-4" onclick="selectBeatCount(4)">٤ حركات (التوسط)</button>
+          <button type="button" class="btn-chip" id="beat-opt-5" onclick="selectBeatCount(5)">٥ حركات (فويق التوسط)</button>
+          <button type="button" class="btn-chip" id="beat-opt-6" onclick="selectBeatCount(6)">٦ حركات (الإشباع)</button>
+          <button type="button" class="btn btn-primary" id="beat-play-btn" onclick="playBeatSimulation()">تشغيل القياس الصوتي</button>
+        </div>
+
+        <div class="beat-track" id="beat-track" aria-live="polite">
+          <div class="beat-cell is-target" data-step="1">١</div>
+          <div class="beat-cell is-target" data-step="2">٢</div>
+          <div class="beat-cell is-inactive" data-step="3">٣</div>
+          <div class="beat-cell is-inactive" data-step="4">٤</div>
+          <div class="beat-cell is-inactive" data-step="5">٥</div>
+          <div class="beat-cell is-inactive" data-step="6">٦</div>
+        </div>
+        <div id="beat-status" class="muted">المختار الآن: <strong>حركتان</strong> — يُقاس به المد الطبيعي، ومد البدل، ومد العوض، والصلة الصغرى، والتمكين.</div>
+      </div>
+
+      <!-- Interactive Madd Duration Comparison Chart -->
+      <div class="chart-shell">
+        <div class="hero-top-row">
+          <div>
+            <h3 class="subhead">خريطة مقارنة مقادير المدود وحكمها التجويدي</h3>
+            <p class="muted">صفّ الأنواع حسب الحكم التجويدي لتتضح الفروق بين الوجوب والجواز واللزوم.</p>
+          </div>
+          <div class="beat-controls" role="group" aria-label="تصفية أنواع المدود">
+            <button type="button" class="btn-chip is-active" id="filter-all" onclick="filterDurationChart('all')">الكل</button>
+            <button type="button" class="btn-chip" id="filter-wajib" onclick="filterDurationChart('wajib')">واجب</button>
+            <button type="button" class="btn-chip" id="filter-jaiz" onclick="filterDurationChart('jaiz')">جائز</button>
+            <button type="button" class="btn-chip" id="filter-lazim" onclick="filterDurationChart('lazim')">لازم</button>
+            <button type="button" class="btn-chip" id="filter-asli" onclick="filterDurationChart('asli')">أصلي</button>
+          </div>
+        </div>
+        <div class="duration-bars" id="duration-bars"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: AL-MADD AL-ASLI & MULHAQAT -->
+    <section id="sec-asli" class="narrative-section reveal-item">
+      <div class="section-header">
+        <span class="kicker">المحور الثاني • المد الأصلي (الطبيعي)</span>
+        <h2 class="section-title">المد الذي لا تقوم ذات الحرف إلا به، و<em>ملحقاته الأربع</em> في حركتين</h2>
+        <p class="muted"><strong>المد الطبيعي:</strong> هو الذي لا يتوقف على سبب من همز أو سكون، بل يكفي فيه وجود أحد حروف المدّ الثلاثة بشرطه. حكمه <strong>واجب</strong> بمقدار <strong>حركتين</strong> فقط، لا يُزاد عليها ولا يُنقص.</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>نوع المد الملحق بالطبيعي</th>
+              <th>الضابط والتعريف الدقيق</th>
+              <th>المقدار والحكم</th>
+              <th>أمثلة قرآنية وتنبيهات</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>١. مد العِوَض</strong></td>
+              <td>الوقف على تنوين النصب (الفتح) بإبداله ألفاً مدّيةً عوضاً عن التنوين.</td>
+              <td><span class="badge-emerald">حركتان (وقفاً)</span></td>
+              <td>
+                <span class="quran">عَلِيم<span class="quran-emerald">اً</span> حَكِيم<span class="quran-emerald">اً</span> ← حَكِيمَا</span>
+                <div class="muted">يُستثنى تنوين الفتح على تاء التأنيث المربوطة: <span class="quran">جَنَّةً</span> ← يُوقف عليها هاءً ساكنة (<span class="quran">جَنَّهْ</span>) بلا مد.</div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>٢. مد الصلة الصغرى</strong></td>
+              <td>إشباع ضمّ هاء الضمير المفرد المذكر الغائب بواو، أو كسرها بياء، إذا وقعت بين متحركين ولم يأتِ بعدها همزة قطع.</td>
+              <td><span class="badge-emerald">حركتان (وصلاً)</span></td>
+              <td>
+                <span class="quran">إِنَّه<span class="quran-emerald">ُ</span> كَانَ • بِه<span class="quran-emerald">ِ</span> بَصِيراً</span>
+                <div class="muted">تُلغى الصلة وقفاً. واستُثني لحفص <span class="quran">يَرْضَهُ لَكُمْ</span> (قصر بلا صلة) و<span class="quran">فِيهِ مُهَاناً</span> (صلة رغم سكون ما قبلها).</div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>٣. مد التمكين</strong></td>
+              <td>الإتيان بياءين أو واوين متجاورتين: أولاهما مشددة مكسورة والثانية ساكنة، أو أولاهما مدية والثانية متحركة؛ لتمكين المد من عدم الإدغام أو السقوط.</td>
+              <td><span class="badge-emerald">حركتان</span></td>
+              <td>
+                <span class="quran">حُيِّيتُمْ • النَّبِيِّينَ • فِي يَوْمٍ • آمَنُوا وَعَمِلُوا</span>
+                <div class="muted">إذا لم يُمكن المدّ في <span class="quran">فِي يَوْمٍ</span> أدغمت الياء في الياء، وهذا لحن جليّ.</div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>٤. مد الحروف الثنائية (حي طهر)</strong></td>
+              <td>الحروف المقطعة في فواتح السور التي يتألف هجاؤها من حرفين ثانيهما ألف (مجموعة في: <strong>حَيٌّ طَهُرَ</strong>).</td>
+              <td><span class="badge-emerald">حركتان</span></td>
+              <td>
+                <span class="quran">ط<span class="quran-emerald">ه</span> • ح<span class="quran-emerald">م</span> (الحاء) • ي<span class="quran-emerald">س</span> (الياء) • ال<span class="quran-emerald">ر</span> (الراء)</span>
+                <div class="muted">تُنطق: طَا هَا، حَا، يَا، رَا (من غير همز).</div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 3: AL-MADD AL-FAR'I BI-SABAB AL-HAMZ -->
+    <section id="sec-hamz" class="narrative-section is-band reveal-item">
+      <div class="section-header">
+        <span class="kicker">المحور الثالث • المد الفرعي بسبب الهمز</span>
+        <h2 class="section-title">الهمزة سبب الزيادة: بين <em>الوجوب المتّصل</em> و<em>الجواز المنفصل</em> وتقدّمها في البدل</h2>
+        <p class="muted">يتفرع المد بسبب الهمزة إلى ثلاثة أحكام رئيسية تختلف باختلاف موضع الهمزة من حرف المد: بعده في الكلمة نفسها، أم بعده في كلمة أخرى، أم قبله.</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="rule-card is-highlighted">
+          <div class="rule-meta-row">
+            <span class="badge-terracotta">حكمه: واجب</span>
+            <span class="badge-brass">المقدار: ٤ أو ٥ حركات</span>
+          </div>
+          <h3 class="subhead">١. المد الواجب المتصل</h3>
+          <p>أن يأتي حرف المدّ وبعده همزة في <strong>كلمة واحدة</strong>. سُمّي واجباً لإجماع القرّاء على وجوب مدّه أكثر من الطبيعي، وسُمّي متصلاً لاتصال حرف المد والهمزة في كلمة واحدة.</p>
+          <div class="example-box">
+            <span class="quran">السَّمَ<span class="quran-focus">اءِ</span> • جَ<span class="quran-focus">اءَ</span> • خَطِ<span class="quran-focus">يئَ</span>تُهُ • سُ<span class="quran-focus">وءَ</span></span>
+          </div>
+          <p class="muted"><strong>ملاحظة مهمّة:</strong> إذا كانت الهمزة متطرّفةً ووُقف عليها (مثل <span class="quran">السَّمَاءِ</span> وقفاً)، جاز مدّه <strong>٦ حركات</strong> أيضاً لاجتماع المتصل مع العارض للسكون.</p>
+        </article>
+
+        <article class="rule-card is-emerald">
+          <div class="rule-meta-row">
+            <span class="badge-emerald">حكمه: جائز</span>
+            <span class="badge-brass">المقدار: ٤ أو ٥ حركات (الشاطبية)</span>
+          </div>
+          <h3 class="subhead">٢. المد الجائز المنفصل (والصلة الكبرى)</h3>
+          <p>أن يقع حرف المد في <strong>آخر الكلمة الأولى</strong>، وتأتي الهمزة في <strong>أول الكلمة الثانية</strong>. سُمّي جائزاً لجواز قصره عند بعض القرّاء ومدّه عند آخرين، والمعتمد في رواية حفص من الشاطبية <strong>٤ أو ٥ حركات</strong>.</p>
+          <div class="example-box">
+            <span class="quran">إِنَّ<span class="quran-emerald">ا أَ</span>عْطَيْنَاكَ • قُ<span class="quran-emerald">وا أَ</span>نفُسَكُمْ • فِ<span class="quran-emerald">ي أَ</span>نفُسِكُمْ</span>
+          </div>
+          <p class="muted"><strong>انتبه للانفصال الحكمي:</strong> نحو <span class="quran">يَ<span class="quran-emerald">ا أَ</span>يُّهَا</span> و<span class="quran">هَٰ<span class="quran-emerald">ؤُ</span>لَاءِ</span>؛ فهما كلمتان حكماً وإن اتصلتا في الرسم العثماني، فيأخذان حكم المنفصل، ولا يصح الوقف على <span class="quran">يَا</span> وحدها. ويلحق بالمنفصل <strong>مد الصلة الكبرى</strong> إذا جاءت بعد هاء الضمير همزة قطع نحو: <span class="quran">مَالَهُ<span class="quran-emerald">ۥ أَ</span>خْلَدَهُ</span>.</p>
+        </article>
+
+        <article class="rule-card is-brass">
+          <div class="rule-meta-row">
+            <span class="badge-emerald">حكمه: جائز</span>
+            <span class="badge-brass">المقدار: حركتان (عند حفص)</span>
+          </div>
+          <h3 class="subhead">٣. مد البدل</h3>
+          <p>أن تتقدّم الهمزة على حرف المدّ في كلمة واحدة، بشرط ألا يأتي بعد حرف المد همزة ولا سكون. وسُمّي بدلاً لأن حرف المد فيه غالباً مُبدَل من همزة ثانية ساكنة.</p>
+          <div class="example-box">
+            <span class="quran"><span class="quran-focus">آ</span>مَنُوا (أصلها أَأْمَنُوا) • <span class="quran-focus">أُو</span>تُوا • <span class="quran-focus">إِي</span>مَاناً</span>
+          </div>
+          <p class="muted"><strong>تمييز امتحاني:</strong> يُلحق بالبدل "الشبيه بالبدل" وهو ما لم يكن حرف المد فيه مبدلاً من همزة، مثل: <span class="quran">الْقُرْآنَ</span> و<span class="quran">مَسْؤُولاً</span>. وإذا جاء بعد البدل سبب أقوى (مثل <span class="quran">آمِّينَ</span>) أُلغي البدل وعُمل بالأقوى.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 4: AL-MADD AL-FAR'I BI-SABAB AL-SUKOON -->
+    <section id="sec-sukoon" class="narrative-section is-paper reveal-item">
+      <div class="section-header">
+        <span class="kicker">المحور الرابع • المد الفرعي بسبب السكون</span>
+        <h2 class="section-title">السكون نوعان: <em>سكون عارض</em> يبيح القصر والإشباع، و<em>سكون لازم</em> يوجب الستّ</h2>
+        <p class="muted">إذا وقع بعد حرف المد أو حرف اللين حرفٌ ساكن، نظرنا إلى ثبات السكون: فإن كان بسبب الوقف فقط فهو عارض أو لين، وإن كان أصلياً ثابتاً وصلاً ووقفاً فهو المد اللازم.</p>
+      </div>
+
+      <div class="card-grid-2">
+        <article class="rule-card is-emerald">
+          <div class="rule-meta-row">
+            <span class="badge-emerald">حكمه: جائز</span>
+            <span class="badge-brass">المقدار: ٢ أو ٤ أو ٦ حركات (وقفاً)</span>
+          </div>
+          <h3 class="subhead">١. المد العارض للسكون</h3>
+          <p>أن يأتي بعد حرف المدّ حرفٌ متحرك في آخر الكلمة يُسكَّن سكوناً عارضاً بسبب الوقف. فإن <strong>وصلتَ</strong> القراءة سقط السكون وعاد مدّاً طبيعياً بحركتين.</p>
+          <div class="example-box">
+            <span class="quran">الْعَالَمِ<span class="quran-emerald">ينَ</span> • نَسْتَعِ<span class="quran-emerald">ينُ</span> • الْمُفْلِحُ<span class="quran-emerald">ونَ</span></span>
+          </div>
+          <p class="muted">يجب على القارئ أن يلتزم بمرتبة واحدة في تلاوته (إما ٢ أو ٤ أو ٦) ولا يخلط بينها عشوائياً.</p>
+        </article>
+
+        <article class="rule-card is-brass">
+          <div class="rule-meta-row">
+            <span class="badge-emerald">حكمه: جائز</span>
+            <span class="badge-brass">المقدار: ٢ أو ٤ أو ٦ حركات (وقفاً فقط)</span>
+          </div>
+          <h3 class="subhead">٢. مد اللين العارض للسكون</h3>
+          <p>أن يقع السكون العارض بسبب الوقف بعد <strong>واو أو ياء ساكنتين مفتوح ما قبلهما</strong>. فيُمدّ وقفاً حركتين أو أربعاً أو ستاً، أما <strong>وصلاً فلا مدّ فيه إطلاقاً</strong>.</p>
+          <div class="example-box">
+            <span class="quran">قُرَ<span class="quran-focus">يْ</span>شٍ • خَ<span class="quran-focus">وْ</span>فٍ • هَٰذَا الْبَ<span class="quran-focus">يْ</span>تِ</span>
+          </div>
+          <p class="muted">قارن بدقة: <span class="quran">رِحْلَةَ الشِّتَاءِ وَالصَّيْفِ</span> — عند الوصل في <span class="quran">الصَّيْفِ</span> لا مد، وعند الوقف فيها مد لين (٢/٤/٦)، والمدّ في <span class="quran">يَوْمِ الدِّينِ</span> في "يوم" لا يوجد أصلاً لأننا لم نقف عليها.</p>
+        </article>
+      </div>
+
+      <div class="ornament-rule">◆ المد اللازم وأقسامه الأربعة (٦ حركات لزوماً) ◆</div>
+
+      <p><strong>المد اللازم:</strong> أن يأتي بعد حرف المدّ (أو حرف اللين في العين) <strong>سكون أصلي ثابت وصلاً ووقفاً</strong> في كلمة أو في حرف من فواتح السور. حكمه <strong>لازم</strong> بإجماع القرّاء ومقداره <strong>٦ حركات</strong>.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>القسم الفرعي</th>
+              <th>الضابط (كيف تميّزه في الاختبار؟)</th>
+              <th>المقدار والحكم</th>
+              <th>أمثلة قرآنية دقيقة</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>١. لازم كلمي مثقّل</strong></td>
+              <td>حرف مدّ بعده حرف <strong>مشدّد</strong> (ساكن أصلي مدغم) في كلمة واحدة.</td>
+              <td><span class="badge-terracotta">٦ حركات لزوماً</span></td>
+              <td><span class="quran">وَلَا الضَّ<span class="quran-focus">الِّ</span>ينَ • الطَّ<span class="quran-focus">امَّ</span>ةُ • دَ<span class="quran-focus">ابَّ</span>ةٍ • أَتُحَ<span class="quran-focus">اجُّ</span>ونِّي</span></td>
+            </tr>
+            <tr>
+              <td><strong>٢. لازم كلمي مخفّف</strong></td>
+              <td>حرف مدّ بعده حرف <strong>ساكن سكوناً أصلياً غير مشدد</strong> في كلمة واحدة.</td>
+              <td><span class="badge-terracotta">٦ حركات لزوماً</span></td>
+              <td><span class="quran"><span class="quran-focus">آلْ</span>آنَ وَقَدْ كُنتُم</span> (موضعان في سورة يونس فقط: الآيتان ٥١ و٩١).</td>
+            </tr>
+            <tr>
+              <td><strong>٣. لازم حرفي مثقّل</strong></td>
+              <td>حرف في فواتح السور هجاؤه ثلاثي أوسطه مد، وثالثه ساكن <strong>مُدغَم</strong> فيما بعده.</td>
+              <td><span class="badge-terracotta">٦ حركات لزوماً</span></td>
+              <td>حرف <strong>اللام</strong> في <span class="quran">الم</span> (لَا<strong>مْ مِ</strong>يمْ)، وحرف <strong>السين</strong> في <span class="quran">طسم</span> (سِي<strong>نْ مِ</strong>يمْ).</td>
+            </tr>
+            <tr>
+              <td><strong>٤. لازم حرفي مخفّف</strong></td>
+              <td>حرف في فواتح السور هجاؤه ثلاثي أوسطه مد، وثالثه ساكن <strong>غير مُدغَم</strong> فيما بعده.</td>
+              <td><span class="badge-terracotta">٦ حركات لزوماً</span></td>
+              <td><span class="quran">ص • ق • ن</span>، والميم في <span class="quran">الم</span>، والسين في <span class="quran">يس</span>، واللام في <span class="quran">الر</span>. <br><span class="muted">حرف <strong>العين</strong> في <span class="quran">كهيعص</span> و<span class="quran">عسق</span> أوسطه ياء لين: فيه ٤ أو ٦ والمقدم ٦.</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="subhead" style="margin-top: var(--space-lg);">خريطة حروف فواتح السور الأربعة عشر (صِلْهُ سُحَيْراً مَنْ قَطَعَك)</h3>
+      <div class="muqattaah-grid">
+        <div class="rule-card">
+          <span class="badge-brass">قسم لا مدّ فيه أصلاً</span>
+          <h4 class="subhead">الألف</h4>
+          <p class="muted">هجاؤها ثلاثة أحرف (أَلِف) وليس في وسطها حرف مدّ، لذلك تُنطق «أَلِفْ» بلا مدّ.</p>
+          <div class="letter-pills">
+            <span class="letter-tile">ألف (ا)</span>
+          </div>
+        </div>
+        <div class="rule-card is-emerald">
+          <span class="badge-emerald">مد طبيعي حرفي (حركتان)</span>
+          <h4 class="subhead">حروف «حَيٌّ طَهُرَ»</h4>
+          <p class="muted">هجاؤها من حرفين ثانيهما ألف مدّية خالية من الهمز، فتُمدّ حركتين فقط.</p>
+          <div class="letter-pills">
+            <span class="letter-tile">ح</span>
+            <span class="letter-tile">ي</span>
+            <span class="letter-tile">ط</span>
+            <span class="letter-tile">هـ</span>
+            <span class="letter-tile">ر</span>
+          </div>
+        </div>
+        <div class="rule-card is-highlighted">
+          <span class="badge-terracotta">مد لازم حرفي (٦ حركات)</span>
+          <h4 class="subhead">حروف «نَقَصَ عَسَلُكُمْ»</h4>
+          <p class="muted">هجاؤها من ثلاثة أحرف أوسطها حرف مدّ (أو لين في العين) وآخرها ساكن.</p>
+          <div class="letter-pills">
+            <span class="letter-tile">ن</span>
+            <span class="letter-tile">ق</span>
+            <span class="letter-tile">ص</span>
+            <span class="letter-tile">ع</span>
+            <span class="letter-tile">س</span>
+            <span class="letter-tile">ل</span>
+            <span class="letter-tile">ك</span>
+            <span class="letter-tile">م</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: AQWA AL-SABABAYN -->
+    <section id="sec-ranks" class="narrative-section is-band reveal-item">
+      <div class="section-header">
+        <span class="kicker">المحور الخامس • قاعدة الترجيح</span>
+        <h2 class="section-title">عندما يجتمع سببان على حرف مدّ واحد: <em>أقوى المدود</em> يحسم الحكم</h2>
+        <p class="muted">قد يتقدّم الهمز على حرف المدّ ثم يعرض بعده سكون أو تشديد. يحسم العلماء الموقف بقاعدة العلامة السمنّودي: <strong>«أَقْوَى المَدُودِ لَازِمٌ فَمَا اتَّصَلْ • فَعَارِضٌ فَذُو انْفِصَالٍ فَبَدَلْ»</strong>.</p>
+      </div>
+
+      <div class="ladder-layout">
+        <div>
+          <h3 class="subhead">سلّم قوّة المدود (من الأقوى للأضعف)</h3>
+          <div id="rank-ladder">
+            <div class="rank-item" data-rank="1">
+              <span><strong>١. المد اللازم</strong> (٦ حركات لزوماً)</span>
+              <span class="badge-terracotta">الأقوى مطلقاً</span>
+            </div>
+            <div class="rank-item" data-rank="2">
+              <span><strong>٢. المد الواجب المتصل</strong> (٤–٥ حركات)</span>
+              <span class="badge-brass">المرتبة الثانية</span>
+            </div>
+            <div class="rank-item" data-rank="3">
+              <span><strong>٣. المد العارض للسكون</strong> (٢–٤–٦ حركات)</span>
+              <span class="badge-emerald">المرتبة الثالثة</span>
+            </div>
+            <div class="rank-item" data-rank="4">
+              <span><strong>٤. المد الجائز المنفصل</strong> (٤–٥ حركات)</span>
+              <span class="badge-emerald">المرتبة الرابعة</span>
+            </div>
+            <div class="rank-item" data-rank="5">
+              <span><strong>٥. مد البدل</strong> (حركتان)</span>
+              <span class="badge-brass">الأضعف</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="activity-panel" style="margin-top: 0;">
+          <span class="kicker">مختبر أقوى السببين</span>
+          <h3 class="subhead">اختر كلمةً اجتمع فيها سببان لترى أيهما يغلب</h3>
+          <div class="word-bank" role="group" aria-label="أمثلة اجتماع السببين">
+            <button type="button" class="word-pill is-active" id="rank-case-0" onclick="selectRankCase(0)">آمِّينَ</button>
+            <button type="button" class="word-pill" id="rank-case-1" onclick="selectRankCase(1)">السَّمَاءِ (وقفاً)</button>
+            <button type="button" class="word-pill" id="rank-case-2" onclick="selectRankCase(2)">وَجَاءُوا أَبَاهُمْ</button>
+            <button type="button" class="word-pill" id="rank-case-3" onclick="selectRankCase(3)">مُسْتَهْزِئُونَ (وقفاً)</button>
+            <button type="button" class="word-pill" id="rank-case-4" onclick="selectRankCase(4)">رِئَاءَ</button>
+          </div>
+          <div id="rank-case-output" class="example-box"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: INTERACTIVE ACTIVITIES -->
+    <section id="sec-activities" class="narrative-section is-paper reveal-item">
+      <div class="section-header">
+        <span class="kicker">المحور السادس • التطبيق العملي</span>
+        <h2 class="section-title">الأنشطة التفاعلية: <em>تحليل وتصنيف واستخراج</em> من الآيات</h2>
+        <p class="muted">تدرّب على مهارات ورقة اختبار التلاوة عبر ثلاثة أنشطة متدرجة: فحص الكلمات، التصنيف السريع، واستخراج المدود من الآيات الكريمة.</p>
+      </div>
+
+      <!-- Activity 1: Word Inspector -->
+      <div class="activity-panel">
+        <div class="hero-top-row">
+          <div>
+            <span class="badge-terracotta">نشاط ١ • محلل الكلمات القرآنية</span>
+            <h3 class="subhead" style="margin-top: var(--space-xs);">تدرّب على استنتاج الحكم قبل كشف البطاقة</h3>
+          </div>
+          <button type="button" class="btn btn-secondary" id="inspector-mode-btn" onclick="toggleInspectorBlindMode()">تفعيل وضع الاختبار الذاتي (إخفاء الإجابة)</button>
+        </div>
+
+        <div class="word-bank" id="inspector-bank"></div>
+        <div class="example-box" id="inspector-card"></div>
+      </div>
+
+      <!-- Activity 2: Quick Classification Challenge -->
+      <div class="activity-panel">
+        <div class="hero-top-row">
+          <div>
+            <span class="badge-emerald">نشاط ٢ • تحدّي التصنيف السريع (١٠ أمثلة)</span>
+            <h3 class="subhead" style="margin-top: var(--space-xs);">صنّف المثال القرآني إلى نوع المد الصحيح</h3>
+          </div>
+          <span class="badge-brass" id="classify-score-pill">النتيجة: ٠ / ١٠</span>
+        </div>
+
+        <div class="progress-rail" aria-hidden="true">
+          <div class="progress-fill" id="classify-progress"></div>
+        </div>
+
+        <div id="classify-stage"></div>
+      </div>
+
+      <!-- Activity 3: Verse Extraction Lab -->
+      <div class="activity-panel">
+        <div class="hero-top-row">
+          <div>
+            <span class="badge-terracotta">نشاط ٣ • مختبر استخراج المدود من الآيات</span>
+            <h3 class="subhead" style="margin-top: var(--space-xs);">اضغط على أي موضع مُظلّل في الآية وحدّد نوع المد ومقداره</h3>
+          </div>
+          <div class="beat-controls" style="margin-bottom: 0;">
+            <button type="button" class="btn-chip is-active" id="verse-tab-0" onclick="selectVerse(0)">الآية ١</button>
+            <button type="button" class="btn-chip" id="verse-tab-1" onclick="selectVerse(1)">الآية ٢</button>
+            <button type="button" class="btn-chip" id="verse-tab-2" onclick="selectVerse(2)">الآية ٣</button>
+          </div>
+        </div>
+
+        <div id="verse-lab-body"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: GRADE 12 EXAM BANK -->
+    <section id="sec-exams" class="narrative-section reveal-item">
+      <div class="section-header">
+        <span class="kicker">المحور السابع • التقييم الختامي</span>
+        <h2 class="section-title">بنك اختبارات التلاوة للصف الثاني عشر — <em>إشراف الأستاذ أشرف الحوراني</em></h2>
+        <p class="muted">ثلاثة نماذج اختبارية محاكية لاختبارات التلاوة المعتمدة، مع تصحيح فوري، وتعليل تجويدي لكل سؤال، وحفظ تلقائي لإجاباتك.</p>
+      </div>
+
+      <div class="beat-controls" role="group" aria-label="اختيار نموذج الاختبار">
+        <button type="button" class="btn-chip is-active" id="exam-tab-0" onclick="selectExam(0)">النموذج ١: المد الأصلي والهمز (١٠ أسئلة)</button>
+        <button type="button" class="btn-chip" id="exam-tab-1" onclick="selectExam(1)">النموذج ٢: المد بسبب السكون واللازم (١٠ أسئلة)</button>
+        <button type="button" class="btn-chip" id="exam-tab-2" onclick="selectExam(2)">النموذج ٣: الاختبار الشامل النهائي (١٢ سؤالاً)</button>
+      </div>
+
+      <div class="activity-panel" id="exam-container"></div>
+
+      <!-- Export & Student Report -->
+      <div class="activity-panel">
+        <span class="badge-emerald">تقرير الإنجاز والشهادة التدريبية</span>
+        <h3 class="subhead" style="margin-top: var(--space-xs);">تصدير ملخّص نتائجك باسمك تحت إشراف الأستاذ أشرف الحوراني</h3>
+        <p class="muted">أدخل اسمك الكامل لتصدير ملف نصيّ منسّق يوثّق درجاتك في الأنشطة والاختبارات الثلاثة، أو أعد تعيين التقدّم للبدء من جديد.</p>
+
+        <div class="export-row">
+          <div class="field-group" style="flex: 1 1 260px;">
+            <label for="student-name-input" class="field-label">اسم الطالب / الطالبة</label>
+            <input type="text" id="student-name-input" class="text-input" placeholder="مثال: عمر خالد أحمد" oninput="saveStudentName(this.value)">
+          </div>
+          <button type="button" class="btn btn-emerald" onclick="exportProgressReport()">تصدير تقرير الإنجاز</button>
+          <button type="button" class="btn btn-danger-outline" id="reset-all-btn" onclick="handleResetAll(this)">إعادة تعيين التقدّم</button>
+        </div>
+        <p id="export-status" class="muted" style="margin-top: var(--space-sm); margin-bottom: 0;" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="ornament-rule">◆ ختام الدليل ◆</div>
+      <p><strong>دليل أحكام المدود واختبارات التلاوة للصف الثاني عشر</strong> — إعداد وتنظيم <strong>الأستاذ أشرف الحوراني</strong>.</p>
+      <p class="muted">المصدر العلمي: منهج التلاوة والتجويد للصف الثاني عشر (أحكام المدود وملحقاتها واختبارات التلاوة ٢٠٢٥ — رواية حفص عن عاصم).</p>
+    </footer>
+
+  </div>
+
+  <api-shim></api-shim>
+  <script>
+    /* ============================================================
+       DATA MODELS (All strings in backtick literals, no trailing commas)
+       ============================================================ */
+
+    const DURATION_DATA = [
+      { id: `asli`, name: `المد الطبيعي (الأصلي)`, category: `asli`, categoryLabel: `أصلي`, min: 2, max: 2, label: `حركتان`, color: `c-emerald` },
+      { id: `iwad`, name: `مد العِوض والصلة الصغرى والتمكين`, category: `asli`, categoryLabel: `ملحق بالأصلي`, min: 2, max: 2, label: `حركتان`, color: `c-emerald` },
+      { id: `badal`, name: `مد البدل`, category: `jaiz`, categoryLabel: `جائز`, min: 2, max: 2, label: `حركتان (حفص)`, color: `c-brass` },
+      { id: `muttasil`, name: `المد الواجب المتصل`, category: `wajib`, categoryLabel: `واجب`, min: 4, max: 5, label: `٤–٥ حركات (٦ وقفاً متطرفاً)`, color: `c-terracotta` },
+      { id: `munfasil`, name: `المد الجائز المنفصل والصلة الكبرى`, category: `jaiz`, categoryLabel: `جائز`, min: 4, max: 5, label: `٤–٥ حركات (الشاطبية)`, color: `c-brass` },
+      { id: `arid`, name: `المد العارض للسكون`, category: `jaiz`, categoryLabel: `جائز`, min: 2, max: 6, label: `٢ أو ٤ أو ٦ حركات`, color: `c-brass` },
+      { id: `leen`, name: `مد اللين العارض للسكون`, category: `jaiz`, categoryLabel: `جائز`, min: 2, max: 6, label: `٢ أو ٤ أو ٦ (وقفاً فقط)`, color: `c-brass` },
+      { id: `lazim`, name: `المد اللازم (الكلمي والحرفي)`, category: `lazim`, categoryLabel: `لازم`, min: 6, max: 6, label: `٦ حركات لزوماً`, color: `c-rose` }
+    ];
+
+    const RANK_CASES = [
+      {
+        word: `آمِّينَ`,
+        context: `قوله تعالى: ﴿وَلَا آمِّينَ الْبَيْتَ الْحَرَامَ﴾`,
+        reasons: [`مد بدل (تقدّمت الهمزة على الألف: أَأْمِين)`, `مد لازم كلمي مثقل (الميم مشددة بعد الألف)`],
+        winnerRank: 1,
+        runnerRank: 5,
+        verdict: `يغلب المد اللازم الكلمي المثقل (المرتبة ١) على مد البدل (المرتبة ٥)، فتُمدّ الألف ٦ حركات لزوماً.`
+      },
+      {
+        word: `السَّمَاءِ (وقفاً)`,
+        context: `عند الوقف على الهمزة المتطرفة في نحو: ﴿أَنزَلَ مِنَ السَّمَاءِ﴾`,
+        reasons: [`مد واجب متصل (حرف المد والهمزة في كلمة واحدة)`, `مد عارض للسكون (تسكين الهمزة عند الوقف)`],
+        winnerRank: 2,
+        runnerRank: 3,
+        verdict: `يغلب المد الواجب المتصل (المرتبة ٢) على العارض للسكون (المرتبة ٣)، فلا يجوز قصرها لحركتين عند الوقف، بل تُمدّ ٤ أو ٥ حركات، ويجوز ٦ حركات لتطرف الهمزة.`
+      },
+      {
+        word: `وَجَاءُوا أَبَاهُمْ`,
+        context: `الواو في كلمة ﴿وَجَاءُوا﴾ عند وصلها بكلمة ﴿أَبَاهُمْ﴾`,
+        reasons: [`مد بدل في الواو (تقدّمت الهمزة المضمومة على الواو)`, `مد جائز منفصل (جاءت همزة ﴿أَبَاهُمْ﴾ بعد الواو في كلمة تالية)`],
+        winnerRank: 4,
+        runnerRank: 5,
+        verdict: `يغلب المد الجائز المنفصل (المرتبة ٤) على مد البدل (المرتبة ٥)، فتُمدّ الواو ٤ أو ٥ حركات وصلاً (وعند الوقف على ﴿وَجَاءُوا﴾ يعود بدلاً بمقدار حركتين).`
+      },
+      {
+        word: `مُسْتَهْزِئُونَ (وقفاً)`,
+        context: `عند الوقف على قوله تعالى: ﴿إِنَّا مَعَكُمْ إِنَّمَا نَحْنُ مُسْتَهْزِئُونَ﴾`,
+        reasons: [`مد بدل (همزة مضمومة قبل الواو)`, `مد عارض للسكون (سكون النون وقفاً)`],
+        winnerRank: 3,
+        runnerRank: 5,
+        verdict: `يغلب المد العارض للسكون (المرتبة ٣) على مد البدل (المرتبة ٥)، فتُمدّ الواو وقفاً ٢ أو ٤ أو ٦ حركات (أما وصلاً فتعود بدلاً بحركتين فقط).`
+      },
+      {
+        word: `رِئَاءَ`,
+        context: `قوله تعالى: ﴿رِئَاءَ النَّاسِ﴾`,
+        reasons: [`مد بدل (الهمزة الأولى قبل الألف)`, `مد واجب متصل (الهمزة الثانية بعد الألف في الكلمة نفسها)`],
+        winnerRank: 2,
+        runnerRank: 5,
+        verdict: `يغلب المد الواجب المتصل (المرتبة ٢) على مد البدل (المرتبة ٥)، فتُمدّ الألف ٤ أو ٥ حركات وجوباً.`
+      }
+    ];
+
+    const INSPECTOR_WORDS = [
+      { word: `الضَّالِّينَ`, type: `مد لازم كلمي مثقّل`, rule: `لازم`, count: `٦ حركات`, explain: `أتى بعد الألف المدّية لامٌ مشدّدة (سكون أصلي مدغم) في كلمة واحدة.` },
+      { word: `آلْآنَ`, type: `مد لازم كلمي مخفّف`, rule: `لازم`, count: `٦ حركات`, explain: `أتى بعد الألف المدّية لامٌ ساكنة سكوناً أصلياً غير مشدّدة؛ وهي الكلمة الوحيدة من هذا النوع في القرآن (يونس).` },
+      { word: `السَّمَاءِ`, type: `مد واجب متصل`, rule: `واجب`, count: `٤ أو ٥ حركات (و٦ وقفاً)`, explain: `اجتمع حرف المد (الألف) والهمزة في كلمة واحدة؛ وعند الوقف تطرّفت الهمزة فجاز ٦ حركات.` },
+      { word: `يَا أَيُّهَا`, type: `مد جائز منفصل (حُكمي)`, rule: `جائز`, count: `٤ أو ٥ حركات`, explain: `أداة النداء «يا» كلمة و«أيها» كلمة ثانية، وإن اتصلتا في الرسم العثماني، فحكمها الجائز المنفصل.` },
+      { word: `أُوتُوا`, type: `مد بدل`, rule: `جائز`, count: `حركتان`, explain: `تقدّمت الهمزة المضمومة على الواو الساكنة في كلمة واحدة ولم يأتِ بعدها همز ولا سكون.` },
+      { word: `خَوْفٍ (وقفاً)`, type: `مد لين عارض للسكون`, rule: `جائز`, count: `٢ أو ٤ أو ٦ حركات`, explain: `الواو ساكنة مفتوح ما قبلها (حرف لين) وسُكِّنت الفاء للوقف؛ ولا مدّ فيها وصلاً.` },
+      { word: `عَلِيماً (وقفاً)`, type: `مد عِوض`, rule: `ملحق بالطبيعي`, count: `حركتان`, explain: `أُبدل تنوين النصب ألفاً مدّية عند الوقف بمقدار حركتين.` },
+      { word: `مَالَهُ أَخْلَدَهُ`, type: `مد صلة كبرى`, rule: `جائز`, count: `٤ أو ٥ حركات`, explain: `وقعت هاء الضمير المفرد المذكر بين متحركين وجاء بعدها همزة قطع في أول الكلمة الثانية.` },
+      { word: `حُيِّيتُمْ`, type: `مد تمكين`, rule: `ملحق بالطبيعي`, count: `حركتان`, explain: `ياء مشددة مكسورة تلتها ياء ساكنة؛ يجب تمكينها وإظهار مدّها حركتين.` },
+      { word: `نَسْتَعِينُ (وقفاً)`, type: `مد عارض للسكون`, rule: `جائز`, count: `٢ أو ٤ أو ٦ حركات`, explain: `جاءت الياء المدية قبل النون التي سُكِّنت سكوناً عارضاً بسبب الوقف.` },
+      { word: `الم (اللام)`, type: `مد لازم حرفي مثقّل`, rule: `لازم`, count: `٦ حركات`, explain: `هجاء اللام «لَامْ» أوسطه ألف مد، وأُدغمت ميمُه في ميم الحرف التالي «مِيمْ»، فثَقُل.` },
+      { word: `آمِّينَ`, type: `مد لازم كلمي مثقّل (أقوى السببين)`, rule: `لازم`, count: `٦ حركات`, explain: `اجتمع البدل واللازم الكلمي المثقل على الألف، فغلب اللازم لقوّته.` }
+    ];
+
+    const CLASSIFY_ITEMS = [
+      { prompt: `الوقف على كلمة ﴿الْمُفْلِحُونَ﴾`, options: [`مد عارض للسكون`, `مد لازم كلمي مخفف`, `مد بدل`, `مد لين`], answer: 0, note: `الواو قبل النون التي سُكنت للوقف: مد عارض للسكون (٢ أو ٤ أو ٦ حركات).` },
+      { prompt: `قوله تعالى: ﴿قُوا أَنفُسَكُمْ﴾`, options: [`مد واجب متصل`, `مد جائز منفصل`, `مد صلة صغرى`, `مد تمكين`], answer: 1, note: `حرف المد في آخر الكلمة الأولى والهمزة في أول الكلمة الثانية: مد جائز منفصل.` },
+      { prompt: `قوله تعالى: ﴿الطَّامَّةُ﴾`, options: [`مد واجب متصل`, `مد عارض للسكون`, `مد لازم كلمي مثقل`, `مد لازم كلمي مخفف`], answer: 2, note: `بعد الألف حرف ميم مشدد في الكلمة نفسها: مد لازم كلمي مثقل (٦ حركات).` },
+      { prompt: `الوقف على كلمة ﴿حَكِيماً﴾`, options: [`مد بدل`, `مد عِوض`, `مد صلة صغرى`, `مد لين`], answer: 1, note: `إبدال تنوين الفتح ألفاً عند الوقف: مد عِوض بمقدار حركتين.` },
+      { prompt: `حرف «القاف» في فاتحة سورة ق ﴿ق ۚ وَالْقُرْآنِ﴾`, options: [`مد طبيعي حرفي (حركتان)`, `مد لازم حرفي مثقل`, `مد لازم حرفي مخفف`, `مد عارض للسكون`], answer: 2, note: `هجاء «قَافْ» ثلاثي أوسطه ألف وآخره فاء ساكنة غير مدغمة: مد لازم حرفي مخفف (٦ حركات).` },
+      { prompt: `قوله تعالى: ﴿إِيمَاناً﴾`, options: [`مد بدل`, `مد تمكين`, `مد واجب متصل`, `مد طبيعي محض`], answer: 0, note: `تقدّمت الهمزة المكسورة على الياء الساكنة: مد بدل (حركتان).` },
+      { prompt: `الوقف على كلمة ﴿قُرَيْشٍ﴾`, options: [`مد عارض للسكون`, `مد لين عارض للسكون`, `مد طبيعي`, `مد تمكين`], answer: 1, note: `الياء ساكنة مفتوح ما قبلها وبعدها حرف سُكّن للوقف: مد لين (٢ أو ٤ أو ٦ وقفاً).` },
+      { prompt: `قوله تعالى: ﴿إِنَّهُ كَانَ﴾ (الهاء وصلاً)`, options: [`مد صلة كبرى`, `مد صلة صغرى`, `مد تمكين`, `مد جائز منفصل`], answer: 1, note: `هاء ضمير بين متحركين ولم يأتِ بعدها همزة: مد صلة صغرى (حركتان وصلاً).` },
+      { prompt: `حرف «الطّاء» في فاتحة سورة ﴿طه﴾`, options: [`لا مد فيه`, `مد طبيعي حرفي (حركتان)`, `مد لازم حرفي مخفف`, `مد لازم حرفي مثقل`], answer: 1, note: `الطاء من حروف «حيّ طهر»، هجاؤها حرفان (طَا)، فتُمد حركتين.` },
+      { prompt: `قوله تعالى: ﴿وَأَحَاطَتْ بِهِ خَطِيئَتُهُ﴾ (الياء في خطيئته)`, options: [`مد بدل`, `مد جائز منفصل`, `مد واجب متصل`, `مد تمكين`], answer: 2, note: `اجتمعت الياء المدّية والهمزة في الكلمة نفسها: مد واجب متصل (٤–٥ حركات).` }
+    ];
+
+    const VERSE_LABS = [
+      {
+        title: `من سورة الفاتحة`,
+        surah: `قال الله تعالى:`,
+        cleanParts: [
+          { text: `بِسْمِ اللَّهِ الرَّحْمَٰنِ ` },
+          { hotspot: true, text: `الرَّحِيمِ`, options: [`مد عارض للسكون (٢/٤/٦ وقفاً)`, `مد واجب متصل (٤–٥)`, `مد لازم كلمي مثقل (٦)`, `مد بدل (٢)`], answer: 0, explain: `عند الوقف على رأس الآية «الرَّحِيمِ» تأتي الياء المدّية قبل الميم الساكنة للوقف، فيكون مدّاً عارضاً للسكون.` },
+          { text: ` ۝ الْحَمْدُ لِلَّهِ رَبِّ ` },
+          { hotspot: true, text: `الْعَالَمِينَ`, options: [`مد لين (٢/٤/٦)`, `مد عارض للسكون (٢/٤/٦ وقفاً)`, `مد عِوض (٢)`, `مد لازم حرفي (٦)`], answer: 1, explain: `الياء بعد الميم المكسورة جاءت قبل النون الموقوف عليها بالسكون العارض.` },
+          { text: ` ۝ ... وَلَا ` },
+          { hotspot: true, text: `الضَّالِّينَ`, options: [`مد لازم كلمي مخفف (٦)`, `مد واجب متصل (٤–٥)`, `مد لازم كلمي مثقل (٦)`, `مد جائز منفصل (٤–٥)`], answer: 2, explain: `الألف في «الضَّالِّينَ» تلتها لام مشدّدة في الكلمة نفسها، فهذا مد لازم كلمي مثقل يمد ٦ حركات لزوماً.` }
+        ]
+      },
+      {
+        title: `من سورة قريش`,
+        surah: `قال الله تعالى:`,
+        cleanParts: [
+          { text: `لِإِيلَافِ ` },
+          { hotspot: true, text: `قُرَيْشٍ`, options: [`مد لين عارض للسكون (٢/٤/٦ وقفاً)`, `مد واجب متصل (٤–٥)`, `مد تمكين (٢)`, `مد عِوض (٢)`], answer: 0, explain: `الياء ساكنة مفتوح ما قبلها في «قريش»، فإذا وقفنا عليها صار مدّ لين عارضاً للسكون (٢ أو ٤ أو ٦ حركات).` },
+          { text: ` ۝ إِيلَافِهِمْ رِحْلَةَ ` },
+          { hotspot: true, text: `الشِّتَاءِ`, options: [`مد جائز منفصل (٤–٥)`, `مد واجب متصل (٤–٥)`, `مد بدل (٢)`, `مد لازم كلمي (٦)`], answer: 1, explain: `اجتمعت الألف المدية والهمزة في كلمة «الشِّتَاءِ» نفسها، فهو مد واجب متصل (٤ أو ٥ حركات).` },
+          { text: ` وَالصَّيْفِ ۝ الَّذِي أَطْعَمَهُم مِّن جُوعٍ وَ` },
+          { hotspot: true, text: `آمَنَهُم`, options: [`مد لازم كلمي (٦)`, `مد تمكين (٢)`, `مد بدل (حركتان)`, `مد صلة كبرى (٤–٥)`], answer: 2, explain: `تقدّمت الهمزة المفتوحة على الألف في «آمَنَهُم»، وليس بعد الألف همز ولا سكون؛ فهو مد بدل (حركتان).` },
+          { text: ` مِّنْ ` },
+          { hotspot: true, text: `خَوْفٍ`, options: [`مد عارض للسكون (٢/٤/٦)`, `مد لين عارض للسكون (٢/٤/٦ وقفاً)`, `مد عِوض (٢)`, `مد صلة صغرى (٢)`], answer: 1, explain: `الواو ساكنة مفتوح ما قبلها في «خَوْفٍ» وجاء الوقف على الفاء، فحكمه مد لين عارض للسكون.` }
+        ]
+      },
+      {
+        title: `من سورة الهمزة وسورة البقرة (آية مختارة)`,
+        surah: `قال الله تعالى:`,
+        cleanParts: [
+          { text: `يَحْسَبُ أَنَّ ` },
+          { hotspot: true, text: `مَالَهُ أَخْلَدَهُ`, options: [`مد صلة صغرى (٢)`, `مد صلة كبرى (٤–٥)`, `مد واجب متصل (٤–٥)`, `مد بدل (٢)`], answer: 1, explain: `وقعت هاء الضمير بين متحركين وجاء بعدها همزة قطع في «أَخْلَدَهُ»، فتُلحق بالمنفصل وتُسمّى مد صلة كبرى (٤–٥ حركات).` },
+          { text: ` ۝ ... ` },
+          { hotspot: true, text: `يَا أَيُّهَا`, options: [`مد واجب متصل (٤–٥)`, `مد جائز منفصل حكمي (٤–٥)`, `مد بدل (٢)`, `مد عِوض (٢)`], answer: 1, explain: `الألف في «يَا» والهمزة في «أَيُّهَا» كلمتان منفصلتان حكماً وإن اتصلتا خطّاً، فيمدّ مدّاً جائزاً منفصلاً.` },
+          { text: ` الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَقُولُوا قَوْلاً ` },
+          { hotspot: true, text: `سَدِيداً`, options: [`مد عِوض (حركتان وقفاً)`, `مد بدل (٢)`, `مد تمكين (٢)`, `مد لين (٢/٤/٦)`], answer: 0, explain: `عند الوقف على «سَدِيداً» يُبدل تنوين النصب ألفاً مدية بمقدار حركتين (مد عِوض).` }
+        ]
+      }
+    ];
+
+    const EXAMS = [
+      {
+        title: `النموذج الأول: المد الأصلي والملحقات والمد بسبب الهمز`,
+        questions: [
+          { q: `الآية التي جمعت حروف المد الثلاثة (الألف والواو والياء) بشروطها في كلمة واحدة هي كلمة:`, opts: [`﴿الْعَالَمِينَ﴾`, `﴿نُوحِيهَا﴾`, `﴿يُوقِنُونَ﴾`, `﴿السَّمَاءِ﴾`], ans: 1, exp: `في كلمة ﴿نُوحِيهَا﴾: الواو ساكنة قبلها ضم، والياء ساكنة قبلها كسر، والألف ساكنة قبلها فتح.` },
+          { q: `ما حكم مدّ الكلمة القرآنية ﴿سِيئَتْ﴾ ومقداره؟`, opts: [`جائز منفصل، ٤–٥ حركات`, `واجب متصل، ٤–٥ حركات`, `مد بدل، حركتان`, `مد تمكين، حركتان`], ans: 1, exp: `الياء مدّية وتلتها همزة في الكلمة نفسها، فحكمه واجب متصل ومقداره ٤ أو ٥ حركات.` },
+          { q: `أي الكلمات الآتية تُعدّ مثالاً على «المد الجائز المنفصل الحُكمي»؟`, opts: [`﴿جَاءَ﴾`, `﴿هَٰؤُلَاءِ﴾`, `﴿آمَنُوا﴾`, `﴿الْبَيْتِ﴾`], ans: 1, exp: `كلمة ﴿هَٰؤُلَاءِ﴾ تتكون من «ها» للتنبيه و«أولاء»؛ فالألف والهمزة في كلمتين حكماً وإن اتصلتا رسماً (وفي «اولاء» متصل أيضاً).` },
+          { q: `الوقف على تنوين الفتح في كلمة ﴿جَنَّةً﴾ يكون:`, opts: [`بمد عِوض حركتين`, `بمد صلة صغرى`, `بإبدال التاء هاءً ساكنة بلا مدّ`, `بمد عارض للسكون`], ans: 2, exp: `تاء التأنيث المربوطة المنونة بالفتح يُوقف عليها هاءً ساكنة ﴿جَنَّهْ﴾ ولا يدخلها مد العِوض.` },
+          { q: `ما نوع المد في قوله تعالى: ﴿عِندَهُ إِلَّا بِإِذْنِهِ﴾ عند وصل الهاء بالهمزة؟`, opts: [`مد صلة صغرى (حركتان)`, `مد صلة كبرى (٤–٥ حركات)`, `مد واجب متصل`, `مد بدل`], ans: 1, exp: `وقعت هاء الضمير المفرد المذكر الغائب بين متحركين وجاء بعدها همزة قطع، فهي مد صلة كبرى.` },
+          { q: `ضابط «مد التمكين» يظهر بوضوح في قوله تعالى:`, opts: [`﴿حُيِّيتُمْ﴾`, `﴿أُوتُوا﴾`, `﴿يَرْضَهُ لَكُمْ﴾`, `﴿عَلِيماً﴾`], ans: 0, exp: `في ﴿حُيِّيتُمْ﴾ ياء مشددة مكسورة تلتها ياء ساكنة؛ ويُمد حركتين لتمكين المد ومنع إدغامه.` },
+          { q: `الكلمة التي يُستثنى فيها لحفص مدّ الصلة الصغرى رغم استيفاء شروط وقوع الهاء بين متحركين هي:`, opts: [`﴿إِنَّهُ كَانَ﴾`, `﴿بِهِ بَصِيراً﴾`, `﴿يَرْضَهُ لَكُمْ﴾`, `﴿مَالَهُ أَخْلَدَهُ﴾`], ans: 2, exp: `قرأ حفص ﴿وَإِن تَشْكُرُوا يَرْضَهُ لَكُمْ﴾ بقصر الهاء (بلا صلة) روايةً.` },
+          { q: `عند الوقف على كلمة ﴿وَجَاءُوا﴾ وحدها (من ﴿وَجَاءُوا أَبَاهُمْ﴾) يصبح نوع المد في الواو:`, opts: [`مدّاً منفصلاً`, `مد بدل (حركتين)`, `مدّاً لازماً`, `مدّ عِوض`], ans: 1, exp: `بزوال الهمزة التي في أول الكلمة الثانية وقفاً، يزول المنفصل ويبقى أصل الواو المسبوقة بهمزة (مد بدل حركتين).` },
+          { q: `الكلمة التي تُعدّ «شبيهاً بالبدل» لأن حرف المدّ لم يُبدل من همزة هي:`, opts: [`﴿آمَنُوا﴾`, `﴿إِيمَاناً﴾`, `﴿الْقُرْآنَ﴾`, `﴿أُوتُوا﴾`], ans: 2, exp: `في ﴿الْقُرْآنَ﴾ تقدّمت الهمزة على الألف، لكن الألف أصلية غير مبدلة من همزة ساكنة، ويأخذ حكم البدل (حركتين).` },
+          { q: `المقدار المعتمد للمد الجائز المنفصل عند حفص من طريق الشاطبية هو:`, opts: [`حركتان فقط`, `٤ أو ٥ حركات`, `٦ حركات وجوباً`, `٣ حركات`], ans: 1, exp: `من طريق الشاطبية يُمد المنفصل ٤ أو ٥ حركات (توسط أو فويق توسط).` }
+        ]
+      },
+      {
+        title: `النموذج الثاني: المد بسبب السكون والمد اللازم وفواتح السور`,
+        questions: [
+          { q: `ما نوع المد في كلمة ﴿آلْآنَ﴾ في سورة يونس ومقداره؟`, opts: [`لازم كلمي مثقّل (٦ حركات)`, `لازم كلمي مخفّف (٦ حركات)`, `مد بدل (حركتان)`, `مد عارض للسكون (٢/٤/٦)`], ans: 1, exp: `تلت الألفَ لامٌ ساكنة سكوناً أصلياً غير مدغمة في كلمة واحدة؛ وهو المثال الوحيد للازم الكلمي المخفف في القرآن.` },
+          { q: `في فاتحة سورة البقرة ﴿الم﴾، ما حكم حرف «الألف» وحرف «اللام» وحرف «الميم» على الترتيب؟`, opts: [`طبيعي – لازم مخفف – لازم مثقل`, `لا مدّ فيه – لازم حرفي مثقّل – لازم حرفي مخفّف`, `لازم – لازم – طبيعي`, `لا مدّ فيه – طبيعي – لازم مخفف`], ans: 1, exp: `الألف لا مد فيها؛ اللام (لَامْ مِيمْ) أدغمت في الميم فهي لازم حرفي مثقّل (٦)؛ والميم (مِيمْ) غير مدغمة فهي لازم حرفي مخفف (٦).` },
+          { q: `حرف «العين» في فاتحة سورة مريم ﴿كهيعص﴾ والشورى ﴿عسق﴾ يختلف عن سائر حروف «نقص عسلكم» بأن:`, opts: [`أوسطه حرف لين، فيجوز فيه ٤ أو ٦ حركات (والمقدم ٦)`, `لا يُمد أصلاً`, `يُمد حركتين فقط`, `أوسطه ألف مدّية`], ans: 0, exp: `هجاء «عَيْنْ» أوسطه ياء ساكنة مفتوح ما قبلها (حرف لين)، لذا جاز فيه التوسط (٤) والإشباع (٦) والمقدم الإشباع.` },
+          { q: `أي المجموعات الآتية تضم حروف فواتح السور التي تُمدّ مدّاً طبيعياً حرفياً (حركتين) فقط؟`, opts: [`نَقَصَ عَسَلُكُمْ`, `حَيٌّ طَهُرَ`, `قُطْبُ جَدٍّ`, `يَرْمَلُونَ`], ans: 1, exp: `حروف «حيٌّ طهر» (ح، ي، ط، هـ، ر) هجاؤها ثنائي على حرفين ثانيهما ألف، فتمد حركتين فقط.` },
+          { q: `ما الفرق الجوهري بين «المد العارض للسكون» و«مد اللين»؟`, opts: [`العارض يمد ٦ فقط واللين ٢ فقط`, `العارض حرفه مدّي (ا، و، ي بشروطها)، واللين حرفه واو أو ياء ساكنتان مفتوح ما قبلهما`, `اللين يمد وصلاً ووقفاً`, `العارض لا يجوز قصره`], ans: 1, exp: `العارض للسكون يكون في حروف المد، أما اللين ففي الواو والياء الساكنتين المفتوح ما قبلهما، وكلاهما يمد وقفاً ٢ أو ٤ أو ٦.` },
+          { q: `حكم الياء في كلمة ﴿الْبَيْتِ﴾ عند **وصلها** بما بعدها هو:`, opts: [`مد لين ٢/٤/٦ حركات`, `مد طبيعي حركتان`, `لا مدّ فيها أصلاً`, `مد عارض للسكون`], ans: 2, exp: `مد اللين لا يثبت إلا عند الوقف؛ أما في حالة الوصل فيُقرأ حرف اللين بلا مد.` },
+          { q: `في قوله تعالى ﴿طسم﴾، حرف «السين» يُصنّف على أنه:`, opts: [`مد لازم حرفي مثقّل`, `مد لازم حرفي مخفّف`, `مد طبيعي حرفي`, `مد عارض للسكون`], ans: 0, exp: `هجاء السين «سِينْ» وتدغم نونها الساكنة في ميم «مِيمْ» بغنّة، ولذا كان حرفياً مثقّلاً.` },
+          { q: `لماذا سُمّي المد اللازم «لازماً»؟`, opts: [`للزوم الوقف عليه`, `للزوم سببه (السكون الأصلي) وصلاً ووقفاً ولزوم مده ٦ حركات عند جميع القرّاء`, `لأنه يلزم الكلمات فقط`, `لأنه يخص أوائل السور فقط`], ans: 1, exp: `سُمّي لازماً للزوم السكون الأصلي فيه وصلاً ووقفاً، ولإجماع القرّاء على مده ست حركات.` },
+          { q: `في قوله تعالى ﴿أَتُحَاجُّونِّي فِي اللَّهِ﴾، كم مدّاً لازماً كلمياً مثقّلاً في كلمة ﴿أَتُحَاجُّونِّي﴾؟`, opts: [`مدّ واحد في الألف فقط`, `مدّان: في الألف (بعدها جيم مشددة) وفي الواو (بعدها نون مشددة)`, `ثلاثة مدود`, `لا يوجد مد لازم`], ans: 1, exp: `الألف تلتها جيم مشددة، والواو تلتها نون مشددة؛ فاجتمع في الكلمة مدّان لازمان كلميان مثقلان (٦ + ٦).` },
+          { q: `الترتيب الصحيح لقوة المدود من الأقوى إلى الأضعف هو:`, opts: [`المتصل – اللازم – العارض – المنفصل – البدل`, `اللازم – المتصل – العارض – المنفصل – البدل`, `اللازم – المنفصل – المتصل – العارض – البدل`, `العارض – اللازم – المتصل – البدل – المنفصل`], ans: 1, exp: `وفق البيت المشهور: أقوى المدود لازم فما اتصل، فعارض فذو انفصال فبدل.` }
+        ]
+      },
+      {
+        title: `النموذج الثالث: الاختبار الشامل للصف الثاني عشر (مسائل التمييز وأقوى السببين)`,
+        questions: [
+          { q: `عند اجتماع مد البدل والمد اللازم على الألف في ﴿آمِّينَ﴾، ما الحكم المعتمد؟`, opts: [`البدل (حركتان)`, `اللازم الكلمي المثقل (٦ حركات)`, `الجائز المنفصل (٤–٥ حركات)`, `العارض للسكون`], ans: 1, exp: `اللازم أقوى المدود (المرتبة ١) فيغلب البدل (المرتبة ٥) ويُمد ٦ حركات لزوماً.` },
+          { q: `إذا وقفنا على كلمة ﴿السَّمَاءِ﴾، يجتمع سببان هما المتصل والعارض للسكون؛ فما المقادير الجائزة؟`, opts: [`٢ أو ٤ أو ٦ حركات`, `٤ أو ٥ أو ٦ حركات (يمتنع القصر حركتين)`, `حركتان فقط`, `٦ حركات لزوماً`], ans: 1, exp: `يغلب المتصل على العارض فيمتنع القصر (٢)، ويبقى التوسط (٤) وفويق التوسط (٥)، وتجوز (٦) لأن الهمزة متطرفة موقوف عليها.` },
+          { q: `أي الكلمات الآتية لا يثبت فيها مد عند **الوصل** ويثبت فقط عند **الوقف**؟`, opts: [`﴿عَلِيماً﴾ و﴿خَوْفٍ﴾`, `﴿السَّمَاءِ﴾ و﴿الضَّالِّينَ﴾`, `﴿آمَنُوا﴾ و﴿إِنَّهُ كَانَ﴾`, `﴿قُوا أَنفُسَكُمْ﴾`], ans: 0, exp: `في ﴿عَلِيماً﴾ مد العوض وقفاً فقط (وصلاً تنوين إدغام/إظهار)، وفي ﴿خَوْفٍ﴾ مد اللين وقفاً فقط.` },
+          { q: `في قوله تعالى ﴿مُسْتَهْزِئُونَ﴾ عند **الوصل** فقط، يكون نوع المد في الواو ومقداره:`, opts: [`عارض للسكون (٢/٤/٦)`, `مد بدل (حركتان)`, `مد تمكين (حركتان)`, `مد لازم (٦)`], ans: 1, exp: `عند الوصل يزول السكون العارض للنّون، فتبقى الهمزة المتقدمة على الواو، فيكون مدّ بدل بمقدار حركتين.` },
+          { q: `في قوله تعالى ﴿فِي يَوْمٍ كَانَ مِقْدَارُهُ﴾، نوع المد في «فِي» عند وصلها بـ «يَوْمٍ» هو:`, opts: [`مد لين`, `مد تمكين (حركتان)`, `مد صلة صغرى`, `مد منفصل`], ans: 1, exp: `ياء مدية ساكنة تلتها ياء متحركة في بداية الكلمة التالية: مد تمكين يُمد حركتين لمنع إدغامهما.` },
+          { q: `الآية التي تحتوي على «مد صلة كبرى» هي:`, opts: [`﴿إِنَّهُ هُوَ التَّوَّابُ﴾`, `﴿أَيَحْسَبُ أَن لَّن يَقْدِرَ عَلَيْهِ أَحَدٌ﴾`, `﴿فِي أَنفُسِكُمْ﴾`, `﴿وَلَا الضَّالِّينَ﴾`], ans: 1, exp: `في ﴿عَلَيْهِ أَحَدٌ﴾ جاءت هاء الضمير بين متحركين وبعدها همزة قطع في «أَحَدٌ».` },
+          { q: `عدد حروف فواتح السور التي تُمدّ بمقدار ٦ حركات (مجموعة في «نقص عسلكم») يساوي:`, opts: [`٥ أحرف`, `٧ أحرف`, `٨ أحرف`, `١٤ حرفاً`], ans: 2, exp: `ن، ق، ص، ع، س، ل، ك، م — مجموعها ٨ أحرف (مضافاً إليها ٥ من حي طهر + الألف = ١٤ حرفاً هي جملة الفواتح).` },
+          { q: `ما نوع المد في كلمة ﴿رِئَاءَ﴾ (في الألف)؟`, opts: [`بدل خالص (٢)`, `واجب متصل (٤–٥) غلب البدل`, `جائز منفصل (٤–٥)`, `عارض للسكون`], ans: 1, exp: `تقدّمت همزة وتأخرت همزة في الكلمة نفسها، فاجتمع البدل والمتصل، والمتصل أقوى فيُعمل به.` },
+          { q: `أحد الأمثلة الآتية يمثّل «مدّاً طبيعياً» وليس بدلاً ولا عارضاً عند الوصل:`, opts: [`﴿قَالَ﴾`, `﴿آدَمَ﴾`, `﴿دَابَّةٍ﴾`, `﴿مَسْؤُولاً﴾`], ans: 0, exp: `﴿قَالَ﴾ مد طبيعي أصلي، بينما ﴿آدَمَ﴾ بدل، و﴿دَابَّةٍ﴾ لازم مثقل، و﴿مَسْؤُولاً﴾ شبيه بالبدل.` },
+          { q: `إذا وقف القارئ على قوله تعالى ﴿مَآبِ﴾، يجتمع في الألف سببان هما:`, opts: [`البدل والمنفصل`, `البدل والعارض للسكون (ويغلب العارض ٢ أو ٤ أو ٦)`, `المتصل واللازم`, `اللين والعوض`], ans: 1, exp: `الألف مسبوقة بهمزة (بدل) وتلاها حرف باء ساكن للوقف (عارض للسكون)؛ والعارض أقوى من البدل.` },
+          { q: `في قوله تعالى: ﴿يَسْأَلُونَكَ عَنِ السَّاعَةِ أَيَّانَ مُرْسَاهَا﴾، لا يوجد في كلمة «السَّاعَةِ» إلا:`, opts: [`مد واجب متصل`, `مد طبيعي (حركتان)`, `مد عارض للسكون وصلاً`, `مد بدل`], ans: 1, exp: `الألف في «السَّاعَةِ» لم يأتِ بعدها همز ولا سكون؛ وحين نوصلها تكون مدّاً طبيعياً بحركتين.` },
+          { q: `القول الصحيح في حكم مد الحرف المشدد بعد حرف المد في كلمة ﴿دَابَّةٍ﴾ هو:`, opts: [`واجب متصل ٥ حركات`, `لازم كلمي مثقّل ٦ حركات`, `عارض للسكون ٦ حركات`, `لازم كلمي مخفف ٦ حركات`], ans: 1, exp: `الباء مشددة في الكلمة نفسها بعد الألف، فالحرف مدغم وسكونه أصلي ثابت وصلاً ووقفاً؛ وهو لازم كلمي مثقّل.` }
+        ]
+      }
+    ];
+
+    /* ============================================================
+       APP STATE & PERSISTENCE
+       ============================================================ */
+    let appState = {
+      studentName: ``,
+      beatCount: 2,
+      durationFilter: `all`,
+      rankCaseIndex: 0,
+      inspectorIndex: 0,
+      inspectorBlind: false,
+      classifyIndex: 0,
+      classifyAnswers: {},
+      verseIndex: 0,
+      verseSolved: {},
+      examIndex: 0,
+      examAnswers: { 0: {}, 1: {}, 2: {} }
+    };
+
+    let beatTimerIds = [];
+    let audioCtx = null;
+
+    /* Helper: Safe DOM access */
+    function byId(id) {
+      return document.getElementById(id);
+    }
+
+    function toArabicDigits(val) {
+      const map = [`٠`, `١`, `٢`, `٣`, `٤`, `٥`, `٦`, `٧`, `٨`, `٩`];
+      return String(val).replace(/[0-9]/g, function(d) { return map[Number(d)]; });
+    }
+
+    async function persistState() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+          await window.notebookAppApi.setAppState(appState);
+        }
+      } catch (err) {
+        /* Fail silently in standalone local preview */
+      }
+    }
+
+    /* ============================================================
+       SECTION 1: BEAT SIMULATOR & DURATION CHART
+       ============================================================ */
+    function selectBeatCount(n) {
+      appState.beatCount = n;
+      [2, 4, 5, 6].forEach(function(k) {
+        const btn = byId(`beat-opt-${k}`);
+        if (btn) btn.classList.toggle(`is-active`, k === n);
+      });
+      const cells = document.querySelectorAll(`#beat-track .beat-cell`);
+      cells.forEach(function(cell) {
+        const step = Number(cell.dataset.step);
+        cell.classList.remove(`is-lit`, `is-target`, `is-inactive`);
+        if (step <= n) {
+          cell.classList.add(`is-target`);
+        } else {
+          cell.classList.add(`is-inactive`);
+        }
+      });
+      const descriptions = {
+        2: `المختار الآن: <strong>حركتان</strong> — مقدار المد الطبيعي، والبدل، والعِوض، والصلة الصغرى، والتمكين، و«حي طهر».`,
+        4: `المختار الآن: <strong>٤ حركات (التوسط)</strong> — مقدار شائع للمد الواجب المتصل والجائز المنفصل، وأحد أوجه العارض واللين.`,
+        5: `المختار الآن: <strong>٥ حركات (فويق التوسط)</strong> — المرتبة العليا المشهورة للمتصل والمنفصل عند حفص.`,
+        6: `المختار الآن: <strong>٦ حركات (الإشباع)</strong> — مقدار واجب للمد اللازم بأنواعه، وأعلى أوجه العارض واللين والمتصل المتطرّف وقفاً.`
+      };
+      const status = byId(`beat-status`);
+      if (status) status.innerHTML = descriptions[n] || ``;
+      persistState();
+    }
+
+    function playTonePulse(isAccent) {
+      try {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (!Ctx) return;
+        if (!audioCtx) audioCtx = new Ctx();
+        if (audioCtx.state === `suspended`) audioCtx.resume();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = `sine`;
+        osc.frequency.value = isAccent ? 528 : 396;
+        gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.12, audioCtx.currentTime + 0.02);
+        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.24);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        osc.stop(audioCtx.currentTime + 0.26);
+      } catch (e) {
+        /* Audio blocked or unsupported */
+      }
+    }
+
+    function playBeatSimulation() {
+      beatTimerIds.forEach(function(id) { clearTimeout(id); });
+      beatTimerIds = [];
+      const target = appState.beatCount || 2;
+      const cells = document.querySelectorAll(`#beat-track .beat-cell`);
+      cells.forEach(function(c) { c.classList.remove(`is-lit`); });
+      const playBtn = byId(`beat-play-btn`);
+      if (playBtn) {
+        playBtn.disabled = true;
+        playBtn.textContent = `جارٍ العدّ...`;
+      }
+      const stepMs = 460;
+      for (let i = 1; i <= target; i++) {
+        const tid = setTimeout(function() {
+          const cell = document.querySelector(`#beat-track .beat-cell[data-step="${i}"]`);
+          if (cell) cell.classList.add(`is-lit`);
+          playTonePulse(i === 1 || i === target);
+          if (i === target) {
+            const endTid = setTimeout(function() {
+              if (playBtn) {
+                playBtn.disabled = false;
+                playBtn.textContent = `تشغيل القياس الصوتي`;
+              }
+            }, 420);
+            beatTimerIds.push(endTid);
+          }
+        }, (i - 1) * stepMs);
+        beatTimerIds.push(tid);
+      }
+    }
+
+    function filterDurationChart(cat) {
+      appState.durationFilter = cat;
+      [`all`, `wajib`, `jaiz`, `lazim`, `asli`].forEach(function(c) {
+        const btn = byId(`filter-${c}`);
+        if (btn) btn.classList.toggle(`is-active`, c === cat);
+      });
+      renderDurationChart();
+      persistState();
+    }
+
+    function renderDurationChart() {
+      const container = byId(`duration-bars`);
+      if (!container) return;
+      const rows = DURATION_DATA.filter(function(item) {
+        return appState.durationFilter === `all` || item.category === appState.durationFilter;
+      });
+      container.innerHTML = rows.map(function(item) {
+        const minPct = (item.min / 6) * 100;
+        const maxPct = (item.max / 6) * 100;
+        return `
+          <div class="duration-row">
+            <div>
+              <strong>${item.name}</strong>
+              <div class="muted" style="font-size: 0.82rem;">${item.categoryLabel}</div>
+            </div>
+            <div class="bar-track" aria-label="${item.name}: ${item.label}">
+              <div class="bar-range-extra ${item.color}" style="width: ${maxPct}%;"></div>
+              <div class="bar-fill ${item.color}" style="width: ${minPct}%;"></div>
+            </div>
+            <div style="font-weight: 700; font-size: 0.9rem; color: var(--on-surface);">${item.label}</div>
+          </div>
+        `;
+      }).join(``);
+    }
+
+    /* ============================================================
+       SECTION 5: AQWA AL-SABABAYN
+       ============================================================ */
+    function selectRankCase(idx) {
+      appState.rankCaseIndex = idx;
+      for (let i = 0; i < RANK_CASES.length; i++) {
+        const btn = byId(`rank-case-${i}`);
+        if (btn) btn.classList.toggle(`is-active`, i === idx);
+      }
+      renderRankCase();
+      persistState();
+    }
+
+    function renderRankCase() {
+      const c = RANK_CASES[appState.rankCaseIndex] || RANK_CASES[0];
+      const out = byId(`rank-case-output`);
+      if (out) {
+        out.innerHTML = `
+          <div class="quran" style="margin-bottom: var(--space-xs);">${c.context}</div>
+          <p style="margin-bottom: var(--space-sm);"><strong>السببان المتنازعان على حرف المد:</strong></p>
+          <ul style="margin: 0 0 var(--space-sm) 0; padding-inline-start: var(--space-lg);">
+            <li>${c.reasons[0]}</li>
+            <li>${c.reasons[1]}</li>
+          </ul>
+          <div class="callout-note" style="margin-bottom: 0;">
+            <strong>الحكم الراجح:</strong> ${c.verdict}
+          </div>
+        `;
+      }
+      const items = document.querySelectorAll(`#rank-ladder .rank-item`);
+      items.forEach(function(el) {
+        const r = Number(el.dataset.rank);
+        el.classList.remove(`is-winner`, `is-runner`);
+        if (r === c.winnerRank) el.classList.add(`is-winner`);
+        if (r === c.runnerRank) el.classList.add(`is-runner`);
+      });
+    }
+
+    /* ============================================================
+       SECTION 6: INTERACTIVE ACTIVITIES
+       ============================================================ */
+    function renderInspector() {
+      const bank = byId(`inspector-bank`);
+      const card = byId(`inspector-card`);
+      const modeBtn = byId(`inspector-mode-btn`);
+      if (!bank || !card) return;
+      if (modeBtn) {
+        modeBtn.textContent = appState.inspectorBlind
+          ? `إلغاء الإخفاء (عرض الشرح مباشرة)`
+          : `تفعيل وضع الاختبار الذاتي (إخفاء الإجابة)`;
+      }
+      bank.innerHTML = INSPECTOR_WORDS.map(function(w, idx) {
+        const cls = idx === appState.inspectorIndex ? `word-pill is-active` : `word-pill`;
+        return `<button type="button" class="${cls}" onclick="selectInspectorWord(${idx})">${w.word}</button>`;
+      }).join(``);
+
+      const cur = INSPECTOR_WORDS[appState.inspectorIndex] || INSPECTOR_WORDS[0];
+      if (appState.inspectorBlind) {
+        card.innerHTML = `
+          <div class="quran" style="font-size: 2rem; text-align: center;">${cur.word}</div>
+          <p class="muted" style="text-align: center;">حاول استنتاج نوع المد وحكمه ومقداره ذهنياً قبل الضغط على زر الكشف.</p>
+          <div style="text-align: center;">
+            <button type="button" class="btn btn-primary" onclick="revealInspectorAnswer()">اكشف الحكم والتعليل</button>
+          </div>
+        `;
+      } else {
+        card.innerHTML = `
+          <div class="hero-top-row" style="margin-bottom: var(--space-sm);">
+            <span class="quran" style="font-size: 1.9rem; color: var(--primary); font-weight: 700;">${cur.word}</span>
+            <div style="display: flex; flex-wrap: wrap; gap: var(--space-xs);">
+              <span class="badge-terracotta">${cur.type}</span>
+              <span class="badge-emerald">الحكم: ${cur.rule}</span>
+              <span class="badge-brass">المقدار: ${cur.count}</span>
+            </div>
+          </div>
+          <p style="margin-bottom: 0;"><strong>التعليل التجويدي:</strong> ${cur.explain}</p>
+        `;
+      }
+    }
+
+    function selectInspectorWord(idx) {
+      appState.inspectorIndex = idx;
+      renderInspector();
+      persistState();
+    }
+
+    function toggleInspectorBlindMode() {
+      appState.inspectorBlind = !appState.inspectorBlind;
+      renderInspector();
+      persistState();
+    }
+
+    function revealInspectorAnswer() {
+      appState.inspectorBlind = false;
+      renderInspector();
+      persistState();
+    }
+
+    /* Activity 2: Quick Classify */
+    function renderClassify() {
+      const stage = byId(`classify-stage`);
+      const pill = byId(`classify-score-pill`);
+      const bar = byId(`classify-progress`);
+      if (!stage) return;
+
+      const total = CLASSIFY_ITEMS.length;
+      let correctCount = 0;
+      let answeredCount = 0;
+      CLASSIFY_ITEMS.forEach(function(item, i) {
+        if (appState.classifyAnswers[i] !== undefined) {
+          answeredCount++;
+          if (appState.classifyAnswers[i] === item.answer) correctCount++;
+        }
+      });
+
+      if (pill) pill.textContent = `النتيجة: ${toArabicDigits(correctCount)} / ${toArabicDigits(total)}`;
+      if (bar) bar.style.width = `${(answeredCount / total) * 100}%`;
+
+      const idx = appState.classifyIndex;
+      const item = CLASSIFY_ITEMS[idx];
+      const chosen = appState.classifyAnswers[idx];
+      const isAnswered = chosen !== undefined;
+
+      const optionsHtml = item.options.map(function(opt, oIdx) {
+        let cls = `option-btn`;
+        if (isAnswered) {
+          if (oIdx === item.answer) cls += ` is-correct`;
+          else if (oIdx === chosen) cls += ` is-wrong`;
+        }
+        return `<button type="button" class="${cls}" ${isAnswered ? `disabled` : ``} onclick="answerClassify(${idx}, ${oIdx})"><span>${opt}</span></button>`;
+      }).join(``);
+
+      let feedbackHtml = ``;
+      if (isAnswered) {
+        const ok = chosen === item.answer;
+        feedbackHtml = `
+          <div class="feedback-box ${ok ? `is-correct` : `is-wrong`}">
+            <strong>${ok ? `إجابة صحيحة!` : `إجابة غير موفقة`}</strong> — ${item.note}
+          </div>
+        `;
+      }
+
+      stage.innerHTML = `
+        <div class="hero-top-row" style="margin-bottom: var(--space-sm);">
+          <span class="kicker" style="margin-bottom: 0;">السؤال ${toArabicDigits(idx + 1)} من ${toArabicDigits(total)}</span>
+          <div style="display: flex; gap: var(--space-xs);">
+            <button type="button" class="btn-chip" ${idx === 0 ? `disabled` : ``} onclick="stepClassify(-1)">السابق</button>
+            <button type="button" class="btn-chip" ${idx === total - 1 ? `disabled` : ``} onclick="stepClassify(1)">التالي</button>
+          </div>
+        </div>
+        <div class="example-box">
+          <div style="font-size: 1.2rem; font-weight: 700;">${item.prompt}</div>
+        </div>
+        <div class="options-grid">${optionsHtml}</div>
+        ${feedbackHtml}
+      `;
+      updateMasterProgress();
+    }
+
+    function answerClassify(qIdx, oIdx) {
+      appState.classifyAnswers[qIdx] = oIdx;
+      renderClassify();
+      persistState();
+    }
+
+    function stepClassify(delta) {
+      const next = appState.classifyIndex + delta;
+      if (next >= 0 && next < CLASSIFY_ITEMS.length) {
+        appState.classifyIndex = next;
+        renderClassify();
+        persistState();
+      }
+    }
+
+    /* Activity 3: Verse Extraction Lab */
+    let activeHotspotIndex = 0;
+
+    function selectVerse(vIdx) {
+      appState.verseIndex = vIdx;
+      activeHotspotIndex = 0;
+      for (let i = 0; i < VERSE_LABS.length; i++) {
+        const btn = byId(`verse-tab-${i}`);
+        if (btn) btn.classList.toggle(`is-active`, i === vIdx);
+      }
+      renderVerseLab();
+      persistState();
+    }
+
+    function selectVerseHotspot(hIdx) {
+      activeHotspotIndex = hIdx;
+      renderVerseLab();
+    }
+
+    function answerVerseHotspot(vIdx, hIdx, oIdx) {
+      const key = `${vIdx}_${hIdx}`;
+      appState.verseSolved[key] = oIdx;
+      renderVerseLab();
+      persistState();
+    }
+
+    function renderVerseLab() {
+      const body = byId(`verse-lab-body`);
+      if (!body) return;
+      const vIdx = appState.verseIndex;
+      const lab = VERSE_LABS[vIdx];
+      const hotspots = [];
+
+      const verseHtml = lab.cleanParts.map(function(part) {
+        if (!part.hotspot) return part.text;
+        const hIdx = hotspots.length;
+        hotspots.push(part);
+        const key = `${vIdx}_${hIdx}`;
+        const solvedVal = appState.verseSolved[key];
+        const isSolved = solvedVal === part.answer;
+        let cls = `verse-hotspot`;
+        if (isSolved) cls += ` is-solved`;
+        if (hIdx === activeHotspotIndex) cls += ` is-current`;
+        return `<button type="button" class="${cls}" onclick="selectVerseHotspot(${hIdx})">${part.text}</button>`;
+      }).join(``);
+
+      const curHotspot = hotspots[activeHotspotIndex] || hotspots[0];
+      const curKey = `${vIdx}_${activeHotspotIndex}`;
+      const chosen = appState.verseSolved[curKey];
+      const hasAnswered = chosen !== undefined;
+
+      const optsHtml = curHotspot.options.map(function(opt, oIdx) {
+        let cls = `option-btn`;
+        if (hasAnswered) {
+          if (oIdx === curHotspot.answer) cls += ` is-correct`;
+          else if (oIdx === chosen) cls += ` is-wrong`;
+        }
+        return `<button type="button" class="${cls}" onclick="answerVerseHotspot(${vIdx}, ${activeHotspotIndex}, ${oIdx})"><span>${opt}</span></button>`;
+      }).join(``);
+
+      let fbHtml = ``;
+      if (hasAnswered) {
+        const ok = chosen === curHotspot.answer;
+        fbHtml = `
+          <div class="feedback-box ${ok ? `is-correct` : `is-wrong`}">
+            <strong>${ok ? `أحسنت! استخراج دقيق` : `حاول مجدداً أو راجع القاعدة:`}</strong> ${curHotspot.explain}
+          </div>
+        `;
+      }
+
+      body.innerHTML = `
+        <p class="muted" style="margin-bottom: var(--space-sm);"><strong>${lab.title}</strong> — ${lab.surah}</p>
+        <div class="verse-interactive">${verseHtml}</div>
+        <div class="example-box">
+          <div class="kicker">تحليل الموضع المختار: <span class="quran" style="font-size: 1.3rem;">${curHotspot.text}</span></div>
+          <div class="options-grid">${optsHtml}</div>
+          ${fbHtml}
+        </div>
+      `;
+      updateMasterProgress();
+    }
+
+    /* ============================================================
+       SECTION 7: GRADE 12 EXAM BANK
+       ============================================================ */
+    function selectExam(idx) {
+      appState.examIndex = idx;
+      for (let i = 0; i < EXAMS.length; i++) {
+        const btn = byId(`exam-tab-${i}`);
+        if (btn) btn.classList.toggle(`is-active`, i === idx);
+      }
+      renderExam();
+      persistState();
+    }
+
+    function answerExamQuestion(eIdx, qIdx, oIdx) {
+      if (!appState.examAnswers[eIdx]) appState.examAnswers[eIdx] = {};
+      appState.examAnswers[eIdx][qIdx] = oIdx;
+      renderExam();
+      persistState();
+    }
+
+    function resetSingleExam(eIdx) {
+      appState.examAnswers[eIdx] = {};
+      renderExam();
+      persistState();
+    }
+
+    function renderExam() {
+      const container = byId(`exam-container`);
+      if (!container) return;
+      const eIdx = appState.examIndex;
+      const exam = EXAMS[eIdx];
+      const answers = appState.examAnswers[eIdx] || {};
+      let correct = 0;
+      let answered = 0;
+
+      exam.questions.forEach(function(q, qIdx) {
+        if (answers[qIdx] !== undefined) {
+          answered++;
+          if (answers[qIdx] === q.ans) correct++;
+        }
+      });
+
+      const total = exam.questions.length;
+      const pct = Math.round((correct / total) * 100);
+      let badgeText = `واصل الحل`;
+      if (answered === total) {
+        if (pct >= 90) badgeText = `ممتاز — إتقان تام`;
+        else if (pct >= 75) badgeText = `جيد جداً`;
+        else badgeText = `يحتاج مراجعة إضافية`;
+      }
+
+      const questionsHtml = exam.questions.map(function(q, qIdx) {
+        const chosen = answers[qIdx];
+        const isAns = chosen !== undefined;
+        const opts = q.opts.map(function(opt, oIdx) {
+          let cls = `option-btn`;
+          if (isAns) {
+            if (oIdx === q.ans) cls += ` is-correct`;
+            else if (oIdx === chosen) cls += ` is-wrong`;
+          }
+          return `<button type="button" class="${cls}" ${isAns ? `disabled` : ``} onclick="answerExamQuestion(${eIdx}, ${qIdx}, ${oIdx})"><span>${opt}</span></button>`;
+        }).join(``);
+
+        const fb = isAns
+          ? `<div class="feedback-box ${chosen === q.ans ? `is-correct` : `is-wrong`}"><strong>${chosen === q.ans ? `إجابة موفقة:` : `التصحيح:`}</strong> ${q.exp}</div>`
+          : ``;
+
+        return `
+          <div class="example-box" style="margin-bottom: var(--space-md); background: var(--surface-paper);">
+            <div style="font-weight: 700; margin-bottom: var(--space-xs);">
+              <span class="badge-terracotta" style="margin-left: var(--space-xs);">س${toArabicDigits(qIdx + 1)}</span>
+              ${q.q}
+            </div>
+            <div class="options-grid">${opts}</div>
+            ${fb}
+          </div>
+        `;
+      }).join(``);
+
+      container.innerHTML = `
+        <div class="hero-top-row">
+          <div>
+            <h3 class="subhead">${exam.title}</h3>
+            <p class="muted" style="margin-bottom: 0;">تمت الإجابة على ${toArabicDigits(answered)} من ${toArabicDigits(total)} أسئلة • العلامة الحالية: <strong>${toArabicDigits(correct)} / ${toArabicDigits(total)}</strong> (${toArabicDigits(pct)}٪)</p>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: var(--space-sm); align-items: center;">
+            <span class="badge-emerald">${badgeText}</span>
+            <button type="button" class="btn btn-secondary" onclick="resetSingleExam(${eIdx})">إعادة حل هذا النموذج</button>
+          </div>
+        </div>
+        <div class="progress-rail" aria-hidden="true">
+          <div class="progress-fill" style="width: ${(answered / total) * 100}%;"></div>
+        </div>
+        <div style="margin-top: var(--space-md);">${questionsHtml}</div>
+      `;
+      updateMasterProgress();
+    }
+
+    /* ============================================================
+       PROGRESS TRACKER, EXPORT & SAFE RESET
+       ============================================================ */
+    function updateMasterProgress() {
+      let totalItems = CLASSIFY_ITEMS.length;
+      let doneItems = Object.keys(appState.classifyAnswers).length;
+
+      VERSE_LABS.forEach(function(lab, vIdx) {
+        let hCount = 0;
+        lab.cleanParts.forEach(function(p) {
+          if (p.hotspot) {
+            totalItems++;
+            if (appState.verseSolved[`${vIdx}_${hCount}`] === p.answer) doneItems++;
+            hCount++;
+          }
+        });
+      });
+
+      EXAMS.forEach(function(ex, eIdx) {
+        totalItems += ex.questions.length;
+        const ansObj = appState.examAnswers[eIdx] || {};
+        doneItems += Object.keys(ansObj).length;
+      });
+
+      const pct = totalItems > 0 ? Math.round((doneItems / totalItems) * 100) : 0;
+      const pctEl = byId(`hero-progress-pct`);
+      const detailEl = byId(`hero-progress-detail`);
+      if (pctEl) pctEl.textContent = `${toArabicDigits(pct)}٪`;
+      if (detailEl) {
+        detailEl.textContent = doneItems === 0
+          ? `ابدأ الأنشطة أو الاختبارات`
+          : `أنجزت ${toArabicDigits(doneItems)} من ${toArabicDigits(totalItems)} بنداً`;
+      }
+    }
+
+    function saveStudentName(val) {
+      appState.studentName = val;
+      persistState();
+    }
+
+    function exportProgressReport() {
+      const name = (appState.studentName || `طالب / طالبة الصف الثاني عشر`).trim();
+      const statusEl = byId(`export-status`);
+
+      let classifyCorrect = 0;
+      CLASSIFY_ITEMS.forEach(function(item, i) {
+        if (appState.classifyAnswers[i] === item.answer) classifyCorrect++;
+      });
+
+      const examSummaries = EXAMS.map(function(ex, eIdx) {
+        const ans = appState.examAnswers[eIdx] || {};
+        let c = 0;
+        ex.questions.forEach(function(q, qIdx) {
+          if (ans[qIdx] === q.ans) c++;
+        });
+        return `- ${ex.title}: ${c} / ${ex.questions.length}`;
+      }).join(`\n`);
+
+      const report = [
+        `============================================================`,
+        `تقرير إنجاز الطالب في دليل أحكام المدود واختبارات التلاوة`,
+        `الصف الثاني عشر — إشراف الأستاذ أشرف الحوراني`,
+        `============================================================`,
+        `اسم الطالب/ة: ${name}`,
+        `نشاط التصنيف السريع: ${classifyCorrect} / ${CLASSIFY_ITEMS.length}`,
+        `نتائج نماذج الاختبارات:`,
+        examSummaries,
+        `============================================================`,
+        `مع تمنيات الأستاذ أشرف الحوراني بالتوفيق والتفوق في اختبارات التلاوة.`
+      ].join(`\n`);
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === `function`) {
+        window.notebookAppApi.triggerFileDownload({
+          content: report,
+          contentType: `text/plain`,
+          encoding: `UTF-8`,
+          filename: `تقرير_أحكام_المدود_أشرف_الحوراني.txt`
+        });
+        if (statusEl) statusEl.textContent = `تم تصدير تقرير الإنجاز بنجاح باسم: ${name}.`;
+      } else {
+        const blob = new Blob([report], { type: `text/plain;charset=utf-8` });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement(`a`);
+        a.href = url;
+        a.download = `تقرير_أحكام_المدود_أشرف_الحوراني.txt`;
+        a.click();
+        URL.revokeObjectURL(url);
+        if (statusEl) statusEl.textContent = `تم تنزيل تقرير الإنجاز بنجاح باسم: ${name}.`;
+      }
+    }
+
+    function handleResetAll(btn) {
+      const statusEl = byId(`export-status`);
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.textContent = `اضغط مرة أخرى لتأكيد مسح التقدّم`;
+        if (statusEl) statusEl.textContent = `تحذير: سيؤدي الضغط مرة ثانية إلى مسح إجاباتك المحفوظة في الأنشطة والاختبارات.`;
+        return;
+      }
+      btn.dataset.armed = `false`;
+      btn.textContent = `إعادة تعيين التقدّم`;
+      appState = {
+        studentName: ``,
+        beatCount: 2,
+        durationFilter: `all`,
+        rankCaseIndex: 0,
+        inspectorIndex: 0,
+        inspectorBlind: false,
+        classifyIndex: 0,
+        classifyAnswers: {},
+        verseIndex: 0,
+        verseSolved: {},
+        examIndex: 0,
+        examAnswers: { 0: {}, 1: {}, 2: {} }
+      };
+      const nameInput = byId(`student-name-input`);
+      if (nameInput) nameInput.value = ``;
+      selectBeatCount(2);
+      filterDurationChart(`all`);
+      selectRankCase(0);
+      renderInspector();
+      renderClassify();
+      selectVerse(0);
+      selectExam(0);
+      updateMasterProgress();
+      persistState();
+      if (statusEl) statusEl.textContent = `تمت إعادة تعيين التقدّم بنجاح.`;
+    }
+
+    /* ============================================================
+       INITIALIZATION
+       ============================================================ */
+    async function initApp() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === `object`) {
+            appState = Object.assign({}, appState, saved);
+            if (!appState.examAnswers) appState.examAnswers = { 0: {}, 1: {}, 2: {} };
+            if (!appState.classifyAnswers) appState.classifyAnswers = {};
+            if (!appState.verseSolved) appState.verseSolved = {};
+          }
+        }
+      } catch (e) {
+        /* Proceed with default state */
+      }
+
+      const nameInput = byId(`student-name-input`);
+      if (nameInput && appState.studentName) nameInput.value = appState.studentName;
+
+      selectBeatCount(appState.beatCount || 2);
+      filterDurationChart(appState.durationFilter || `all`);
+      selectRankCase(appState.rankCaseIndex || 0);
+      renderInspector();
+      renderClassify();
+      selectVerse(appState.verseIndex || 0);
+      selectExam(appState.examIndex || 0);
+      updateMasterProgress();
+
+      if (window.lucide && typeof window.lucide.createIcons === `function`) {
+        window.lucide.createIcons();
+      }
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener(`DOMContentLoaded`, initApp);
+  </script>
+</body>
+</html>
